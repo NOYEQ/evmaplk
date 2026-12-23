@@ -1,0 +1,22 @@
+name: Keep Supabase Awake
+
+on:
+  schedule:
+    # Runs every 3 days at 04:15 UTC so Supabase free tier never pauses after 7 days idle
+    - cron: "15 4 */3 * *"
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping /api/health (no-store DB query)
+        env:
+          EVMAP_SITE_URL: ${{ vars.EVMAP_SITE_URL }}
+        run: |
+          if [ -z "$EVMAP_SITE_URL" ]; then
+            echo "Set repository variable EVMAP_SITE_URL (e.g. https://evmaplk.vercel.app) to enable keep-alive pings."
+            exit 0
+          fi
+          curl --fail --silent --show-error "${EVMAP_SITE_URL%/}/api/health"
+          echo ""

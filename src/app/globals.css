@@ -1,0 +1,92 @@
+@import "tailwindcss";
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+:root {
+  color-scheme: light dark;
+  --surface: #ffffff;
+  --surface-muted: #f8fafc;
+  --surface-elevated: #ffffff;
+  --foreground: #0f172a;
+  --foreground-muted: #475569;
+  --border-subtle: #e2e8f0;
+  --brand: #059669;
+  --brand-hover: #047857;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface: #0b1120;
+    --surface-muted: #111827;
+    --surface-elevated: #151f32;
+    --foreground: #f1f5f9;
+    --foreground-muted: #94a3b8;
+    --border-subtle: #1e293b;
+    --brand: #10b981;
+    --brand-hover: #34d399;
+  }
+}
+
+html,
+body {
+  background-color: var(--surface);
+  color: var(--foreground);
+  font-family:
+    ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Accessible visually-hidden utility (opts out on focus-within for skip links) */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+:where(a:any-link, button, input, select, textarea):focus-visible {
+  outline: 2.5px solid var(--brand);
+  outline-offset: 2px;
+}
+
+/* Hide horizontal scrollbar on filter chip strip while keeping scrollability */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* MapLibre popup & attribution polish */
+.maplibregl-ctrl-attrib {
+  font-size: 11px !important;
+  background: rgba(255, 255, 255, 0.85) !important;
+  color: #334155 !important;
+}
+
+@media (prefers-color-scheme: dark) {
+  .maplibregl-ctrl-attrib {
+    background: rgba(15, 23, 42, 0.85) !important;
+    color: #cbd5e1 !important;
+  }
+  .maplibregl-ctrl-attrib a {
+    color: #e2e8f0 !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
