@@ -22,7 +22,7 @@ export function getClientIp(request: Request): string {
 export function hmacHash(value: string, scope: "ip" | "device"): string {
   const secret =
     process.env.IP_HASH_SECRET ||
-    (process.env.NODE_ENV !== "production" ? "evmaplk-dev-only-secret" : "");
+    (process.env.NODE_ENV !== "production" ? "powerevlk-dev-only-secret" : "");
 
   if (!secret) {
     throw new Error("IP_HASH_SECRET must be set in production");
@@ -34,20 +34,59 @@ export function hmacHash(value: string, scope: "ip" | "device"): string {
     .digest("hex");
 }
 
+/**
+ * Lightweight same-origin check to block cross-site automated POSTs when
+ * Cloudflare Turnstile is not yet configured.
+ */
+export function isAllowedRequestOrigin(request: Request): boolean {
+  const origin = request.headers.get("origin");
+  if (!origin) return true; // Non-browser / same-origin requests without Origin header
+
+  try {
+    const originHost = new URL(origin).host.toLowerCase();
+    const requestHost = (
+      request.headers.get("x-forwarded-host") ||
+      request.headers.get("host") ||
+      ""
+    )
+      .split(",")[0]
+      ?.trim()
+      .toLowerCase();
+
+    if (requestHost && originHost === requestHost) return true;
+
+    const siteUrl = process.env.NEXT_PUBLIC_SITE_URL;
+    if (siteUrl) {
+      const siteHost = new URL(siteUrl).host.toLowerCase();
+      if (originHost === siteHost || originHost.endsWith(`.${siteHost}`)) {
+        return true;
+      }
+    }
+
+    if (
+      originHost.startsWith("localhost:") ||
+      originHost === "localhost" ||
+      originHost.endsWith(".vercel.app")
+    ) {
+      return true;
+    }
+
+    return false;
+  } catch {
+    return false;
+  }
+}
+
 export async function verifyTurnstileToken(
   token: string,
   remoteIp: string,
 ): Promise<{ success: boolean; error?: string }> {
   const secretKey = process.env.TURNSTILE_SECRET_KEY;
 
+  // If Cloudflare Turnstile keys are not configured yet, gracefully fall back
+  // to built-in honeypot + same-origin + HMAC device/IP rate-limit protection.
   if (!secretKey) {
-    if (process.env.NODE_ENV !== "production") {
-      return { success: true };
-    }
-    return {
-      success: false,
-      error: "Spam protection is not configured on the server.",
-    };
+    return { success: true };
   }
 
   if (!token) {

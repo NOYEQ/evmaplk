@@ -42,6 +42,7 @@ export function SubmitStationForm() {
   const [connectorSummary, setConnectorSummary] = useState("");
   const [contactPhone, setContactPhone] = useState("");
   const [notes, setNotes] = useState("");
+  const [website, setWebsite] = useState("");
   const [turnstileToken, setTurnstileToken] = useState("");
   const [resetSignal, setResetSignal] = useState(0);
 
@@ -108,6 +109,7 @@ export function SubmitStationForm() {
           connectorSummary,
           contactPhone: contactPhone.trim() || undefined,
           notes: notes.trim() || undefined,
+          website,
           turnstileToken,
         }),
       });
@@ -425,6 +427,18 @@ export function SubmitStationForm() {
       </div>
 
       <TurnstileWidget onVerify={setTurnstileToken} resetSignal={resetSignal} />
+
+      {/* Honeypot field to catch automated bots silently */}
+      <input
+        type="text"
+        name="website"
+        value={website}
+        onChange={(e) => setWebsite(e.target.value)}
+        tabIndex={-1}
+        autoComplete="off"
+        aria-hidden="true"
+        className="hidden"
+      />
 
       {error && (
         <p

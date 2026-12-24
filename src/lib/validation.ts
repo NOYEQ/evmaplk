@@ -17,6 +17,7 @@ export const checkInInputSchema = z.object({
     .optional()
     .transform((val) => (val && val.length > 0 ? val : undefined)),
   turnstileToken: z.string().trim().optional().default(""),
+  website: z.string().max(0).optional().default(""),
   deviceId: z
     .string()
     .trim()
@@ -76,6 +77,7 @@ export const submissionInputSchema = z.object({
     .optional()
     .transform((val) => (val && val.length > 0 ? val : undefined)),
   turnstileToken: z.string().trim().optional().default(""),
+  website: z.string().max(0).optional().default(""),
 });
 
 export type SubmissionInput = z.infer<typeof submissionInputSchema>;

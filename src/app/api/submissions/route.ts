@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import {
   getClientIp,
   hmacHash,
+  isAllowedRequestOrigin,
   verifyTurnstileToken,
 } from "@/lib/security";
 import { createSubmissionRecord } from "@/lib/supabase/queries";
@@ -9,6 +10,13 @@ import { submissionInputSchema } from "@/lib/validation";
 
 export async function POST(request: Request) {
   try {
+    if (!isAllowedRequestOrigin(request)) {
+      return NextResponse.json(
+        { error: "Request origin is not allowed." },
+        { status: 403 },
+      );
+    }
+
     const rawBody = await request.json().catch(() => null);
     const parsed = submissionInputSchema.safeParse(rawBody);
 

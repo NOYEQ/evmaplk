@@ -69,6 +69,7 @@ export function CheckInForm({
   const noteId = useId();
   const [status, setStatus] = useState<ReportableStatus>("working");
   const [note, setNote] = useState("");
+  const [website, setWebsite] = useState("");
   const [turnstileToken, setTurnstileToken] = useState("");
   const [resetSignal, setResetSignal] = useState(0);
   const [submitting, setSubmitting] = useState(false);
@@ -90,6 +91,7 @@ export function CheckInForm({
           stationId,
           status,
           note: note.trim() || undefined,
+          website,
           turnstileToken,
           deviceId: deviceId || undefined,
         }),
@@ -191,6 +193,18 @@ export function CheckInForm({
       </div>
 
       <TurnstileWidget onVerify={setTurnstileToken} resetSignal={resetSignal} />
+
+      {/* Honeypot field to catch automated bots silently */}
+      <input
+        type="text"
+        name="website"
+        value={website}
+        onChange={(e) => setWebsite(e.target.value)}
+        tabIndex={-1}
+        autoComplete="off"
+        aria-hidden="true"
+        className="hidden"
+      />
 
       {error && (
         <p

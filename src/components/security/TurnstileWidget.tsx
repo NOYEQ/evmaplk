@@ -91,11 +91,7 @@ export function TurnstileWidget({
   }, [resetSignal]);
 
   if (!SITE_KEY) {
-    return (
-      <p className="text-xs text-slate-500 dark:text-slate-400">
-        Spam protection active in production (local dev mode).
-      </p>
-    );
+    return null;
   }
 
   return <div ref={containerRef} className="min-h-[65px]" />;
