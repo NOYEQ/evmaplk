@@ -1,5 +1,2357 @@
 [
   {
+    "id": "3b2493d7-2d81-493c-a80f-11a2eb452bd3",
+    "slug": "sasa-ev-charging-station-kovinna-ocm-509581",
+    "name": "Sasa EV Charging Station",
+    "network": "(Unknown Operator)",
+    "city": "Kovinna",
+    "city_slug": "kovinna",
+    "corridors": [
+      "colombo-negombo-airport"
+    ],
+    "address": "1/1/20, Walawwatta, Andiambalama, Kovinna",
+    "lat": 7.182299,
+    "lng": 79.900058,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=7.182299,79.900058",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-509581",
+      "phone": "0773691421"
+    },
+    "connectors": [
+      {
+        "id": "897522ea-01c5-442c-a4dc-cec8fc1866e2",
+        "type": "Type 2",
+        "power_kw": 40,
+        "port_count": 1,
+        "current_type": "DC"
+      }
+    ]
+  },
+  {
+    "id": "b9bdbb05-9683-4f2b-a848-c0c550a82cf1",
+    "slug": "runaliya-resort-abhayawewa-ocm-498475",
+    "name": "Runaliya Resort",
+    "network": "(Unknown Operator)",
+    "city": "Abhayawewa",
+    "city_slug": "abhayawewa",
+    "corridors": [
+      "colombo-dambulla-anuradhapura"
+    ],
+    "address": "No.288/A, Yodha Ela Road, Abhayawewa",
+    "lat": 8.361413,
+    "lng": 80.375985,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=8.361413,80.375985",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-498475",
+      "phone": "0767507462"
+    },
+    "connectors": [
+      {
+        "id": "5d3fad4d-ea5b-4d6a-a7ba-6242cc73e4f0",
+        "type": "CCS2",
+        "power_kw": 7,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "6fa55686-5ab5-40e0-a902-9ad9bd1233c2",
+    "slug": "sigiri-ev-plug-share-ahangama-ahangama-ocm-492048",
+    "name": "Sigiri EV Plug Share Ahangama",
+    "network": "(Unknown Operator)",
+    "city": "Ahangama",
+    "city_slug": "ahangama",
+    "corridors": [
+      "colombo-galle",
+      "southern-expressway"
+    ],
+    "address": "Public Market Complex , Galle Matara Road , Ahangama",
+    "lat": 5.973221,
+    "lng": 80.361807,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=5.973221,80.361807",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-492048",
+      "phone": "0777900060",
+      "pricingNote": "100/- per kWh "
+    },
+    "connectors": [
+      {
+        "id": "f425e173-fe32-4488-aa74-b01d5225d75e",
+        "type": "Type 2",
+        "power_kw": 3,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "bbac7a25-074b-4b0e-a0ea-80b6be79c460",
+    "slug": "al-manar-road-periyaneelavanai-ocm-487590",
+    "name": "Al-Manar Road",
+    "network": "(Business Owner at Location)",
+    "city": "Periyaneelavanai",
+    "city_slug": "periyaneelavanai",
+    "corridors": [],
+    "address": "Al-Manar Road, Maruthamunai, Periyaneelavanai",
+    "lat": 7.436542,
+    "lng": 81.81363,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=7.436542,81.813630",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-487590"
+    },
+    "connectors": [
+      {
+        "id": "9eca6596-794a-4ba9-ad5f-bd2c421e7fd2",
+        "type": "CCS2",
+        "power_kw": 500,
+        "port_count": 12,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "97734e57-5389-40a8-ab2c-98cde0bb89b2",
+    "slug": "hikka-plugzone-hikkaduwa-ocm-480695",
+    "name": "Hikka PlugZone",
+    "network": "(Business Owner at Location)",
+    "city": "Hikkaduwa",
+    "city_slug": "hikkaduwa",
+    "corridors": [
+      "colombo-galle",
+      "southern-expressway"
+    ],
+    "address": "Pinkanda, Dodanduwa, Hikkaduwa",
+    "lat": 6.129527,
+    "lng": 80.132884,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.129527,80.132884",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-480695",
+      "phone": "0710469730",
+      "pricingNote": "130LKR per kw"
+    },
+    "connectors": [
+      {
+        "id": "8451e631-abd6-4284-a1b1-5f89f962426b",
+        "type": "Type 2",
+        "power_kw": 30,
+        "port_count": 1,
+        "current_type": "DC"
+      }
+    ]
+  },
+  {
+    "id": "4af34f16-79bd-4758-a354-b2a290b63d8d",
+    "slug": "evo-charge-mirigama-mirigama-ocm-474960",
+    "name": "EVO Charge Mirigama",
+    "network": "(Unknown Operator)",
+    "city": "Mirigama",
+    "city_slug": "mirigama",
+    "corridors": [],
+    "address": "94/4, Indiparape, Mirigama",
+    "lat": 7.21719,
+    "lng": 80.112917,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=7.217190,80.112917",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-474960",
+      "phone": "0718187989"
+    },
+    "connectors": [
+      {
+        "id": "c45e48b9-a61c-4b88-a580-20d2b3b1bd66",
+        "type": "Type 2",
+        "power_kw": 60,
+        "port_count": 2,
+        "current_type": "DC"
+      }
+    ]
+  },
+  {
+    "id": "5f82b3d0-930a-45ea-a6f4-0948c997b522",
+    "slug": "evo-ev-charing-station-matara-matara-ocm-472593",
+    "name": "EVO EV Charing Station - Matara",
+    "network": "(Unknown Operator)",
+    "city": "Matara",
+    "city_slug": "matara",
+    "corridors": [
+      "colombo-galle",
+      "southern-expressway"
+    ],
+    "address": "20/A/1, Servatius Rd, Matara",
+    "lat": 5.94448,
+    "lng": 80.551417,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=5.944480,80.551417",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-472593",
+      "phone": "0768766088",
+      "pricingNote": "Rs 100 per KW"
+    },
+    "connectors": [
+      {
+        "id": "98d9df3c-18fb-401b-a421-5cce9f12eed0",
+        "type": "CHAdeMO",
+        "power_kw": 40,
+        "port_count": 2,
+        "current_type": "DC"
+      },
+      {
+        "id": "e27a4596-0681-4ec7-a001-12347dbf14a4",
+        "type": "Type 2",
+        "power_kw": 22,
+        "port_count": 1,
+        "current_type": "AC"
+      },
+      {
+        "id": "c184f7c1-a54c-4089-a60d-dd5a32d5a248",
+        "type": "Type 2",
+        "power_kw": 22,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "89a498ec-7708-4ebf-a2fd-0175752a6dba",
+    "slug": "sakalya-lake-view-tissamaharama-ocm-469432",
+    "name": "Sakalya Lake View",
+    "network": "(Unknown Operator)",
+    "city": "Tissamaharama",
+    "city_slug": "tissamaharama",
+    "corridors": [],
+    "address": "Sandungama Road, Tissamaharama",
+    "lat": 6.289628,
+    "lng": 81.275504,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.289628,81.275504",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-469432",
+      "phone": "0773481988"
+    },
+    "connectors": [
+      {
+        "id": "b861b3db-ccfd-4940-a3ce-334a277dd3db",
+        "type": "Type 2",
+        "power_kw": 7,
+        "port_count": 1,
+        "current_type": "AC"
+      },
+      {
+        "id": "e3e7c7a1-1bf9-4766-a28f-e669cc3f3621",
+        "type": "CHAdeMO",
+        "power_kw": 7,
+        "port_count": 1,
+        "current_type": "AC"
+      },
+      {
+        "id": "90653e2d-a7a2-470b-a331-7deeae53cebc",
+        "type": "Type 2",
+        "power_kw": 7,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "4359d735-1e82-4fa5-a462-151a3eac2496",
+    "slug": "sooriya-wessagiri-resort-anuradhapura-ocm-460586",
+    "name": "Sooriya Wessagiri Resort",
+    "network": "(Unknown Operator)",
+    "city": "Anuradhapura",
+    "city_slug": "anuradhapura",
+    "corridors": [
+      "colombo-dambulla-anuradhapura"
+    ],
+    "address": "Kurunegala Road, Anuradhapura",
+    "lat": 8.324315,
+    "lng": 80.385117,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=8.324315,80.385117",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-460586",
+      "pricingNote": "100"
+    },
+    "connectors": [
+      {
+        "id": "34293d09-8a28-4226-a730-755b01dc7be1",
+        "type": "Type 2",
+        "power_kw": 22,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "c55f3810-f4b2-4180-a2e7-80a9b5f0fd27",
+    "slug": "keells-puttalam-ocm-460066",
+    "name": "Keells",
+    "network": "Volta Charging",
+    "city": "Puttalam",
+    "city_slug": "puttalam",
+    "corridors": [],
+    "address": "A10, Puttalam",
+    "lat": 8.028023,
+    "lng": 79.837119,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=8.028023,79.837119",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-460066",
+      "pricingNote": "142"
+    },
+    "connectors": [
+      {
+        "id": "33e788b4-3832-48f0-ae6a-03eb784867b8",
+        "type": "CHAdeMO",
+        "power_kw": 30,
+        "port_count": 1,
+        "current_type": "DC"
+      }
+    ]
+  },
+  {
+    "id": "b7f6e49e-bc5d-4461-ada5-7bd067c09c44",
+    "slug": "modern-technology-lanka-galle-ocm-266281",
+    "name": "Modern Technology Lanka",
+    "network": "chargeNET",
+    "city": "Galle",
+    "city_slug": "galle",
+    "corridors": [
+      "colombo-galle",
+      "southern-expressway"
+    ],
+    "address": "299b Morris Rd, Galle",
+    "lat": 6.069316,
+    "lng": 80.234063,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.069316,80.234063",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-266281",
+      "phone": "0771480884",
+      "pricingNote": "70LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "fed3e14e-f07d-424e-a7c8-460592483634",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "921210f8-80cf-4ef4-a3be-41e00011815f",
+    "slug": "galle-ev-point-galle-ocm-264394",
+    "name": "Galle EV Point",
+    "network": "EV Point Moldova",
+    "city": "Galle",
+    "city_slug": "galle",
+    "corridors": [
+      "colombo-galle",
+      "southern-expressway"
+    ],
+    "address": "Southern Expy Access Rd, Walahanduwa, Sri Lanka, Galle",
+    "lat": 6.051664,
+    "lng": 80.25802,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.051664,80.258020",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-264394",
+      "phone": "0767604103 ",
+      "parkingNotes": "Must have EVPoint Card",
+      "pricingNote": "30 LKR per minute"
+    },
+    "connectors": [
+      {
+        "id": "7d01d890-983b-400b-a087-2e831746e1cb",
+        "type": "CHAdeMO",
+        "power_kw": 50,
+        "port_count": 1,
+        "current_type": "DC"
+      }
+    ]
+  },
+  {
+    "id": "7bbdd3a6-df3a-47b4-a1ed-6c49938051b9",
+    "slug": "ceylon-electricity-board-avissawella-avissawella-ocm-264392",
+    "name": "Ceylon Electricity Board - Avissawella",
+    "network": "chargeNET",
+    "city": "Avissawella",
+    "city_slug": "avissawella",
+    "corridors": [],
+    "address": "Avissawella By Pass Rd, Avissawella, Avissawella",
+    "lat": 6.947589,
+    "lng": 80.214368,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.947589,80.214368",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-264392",
+      "phone": "0717219775",
+      "pricingNote": "Day : 83.08 LKR/kWh | Peak : 107.70 LKR/kWh | Off Peak : 51.29 LKR/kWh "
+    },
+    "connectors": [
+      {
+        "id": "deef262b-9e8c-43f4-af4e-4d79cf28498b",
+        "type": "CHAdeMO",
+        "power_kw": 50,
+        "port_count": 1,
+        "current_type": "DC"
+      }
+    ]
+  },
+  {
+    "id": "d2e056ec-7c95-470b-a8b1-9dacbc02c978",
+    "slug": "ceylon-electricity-board-nuwara-eliya-nuwara-eliya-ocm-264391",
+    "name": "Ceylon Electricity Board - Nuwara Eliya",
+    "network": "chargeNET",
+    "city": "Nuwara Eliya",
+    "city_slug": "nuwara-eliya",
+    "corridors": [
+      "kandy-nuwara-eliya"
+    ],
+    "address": "5 Upper Lake Rd, Nuwara Eliya, Sri Lanka, Nuwara Eliya",
+    "lat": 6.965801,
+    "lng": 80.771932,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.965801,80.771932",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-264391",
+      "phone": "0522 222 343",
+      "pricingNote": "Day : 83.08 LKR/kWh | Peak : 107.70 LKR/kWh | Off Peak : 51.29 LKR/kWh "
+    },
+    "connectors": [
+      {
+        "id": "d2af1e1c-359b-4aa7-adc6-3d66d976dab8",
+        "type": "CHAdeMO",
+        "power_kw": 50,
+        "port_count": 1,
+        "current_type": "DC"
+      }
+    ]
+  },
+  {
+    "id": "0d01bad5-cf13-44b4-aab6-56656622a4c0",
+    "slug": "ceylon-electricity-board-kandy-kandy-ocm-264389",
+    "name": "Ceylon Electricity Board - Kandy",
+    "network": "chargeNET",
+    "city": "Kandy",
+    "city_slug": "kandy",
+    "corridors": [
+      "colombo-kandy",
+      "kandy-nuwara-eliya"
+    ],
+    "address": "Thilak Ratnayake Mawatha, Kandy, Sri Lanka, Kandy",
+    "lat": 7.294208,
+    "lng": 80.633794,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=7.294208,80.633794",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-264389",
+      "phone": "0717219775 ",
+      "pricingNote": "Day : 83.08 LKR/kWh | Peak : 107.70 LKR/kWh | Off Peak : 51.29 LKR/kWh "
+    },
+    "connectors": [
+      {
+        "id": "e9f7527d-8f9c-4b27-accb-ae95a9546cc2",
+        "type": "CHAdeMO",
+        "power_kw": 50,
+        "port_count": 1,
+        "current_type": "DC"
+      }
+    ]
+  },
+  {
+    "id": "a78afda5-6783-452f-a786-381ebed4f5d9",
+    "slug": "ceylon-electricity-board-dambulla-dambulla-ocm-264388",
+    "name": "Ceylon Electricity Board - Dambulla",
+    "network": "chargeNET",
+    "city": "Dambulla",
+    "city_slug": "dambulla",
+    "corridors": [
+      "colombo-dambulla-anuradhapura"
+    ],
+    "address": "352a Kurunegala Rd, Dambulla, Dambulla",
+    "lat": 7.869634,
+    "lng": 80.648225,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=7.869634,80.648225",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-264388",
+      "phone": "0717219775",
+      "pricingNote": "Day : 83.08 LKR/kWh | Peak : 107.70 LKR/kWh | Off Peak : 51.29 LKR/kWh "
+    },
+    "connectors": [
+      {
+        "id": "ade6a464-0989-45e2-adc5-c73548a506c6",
+        "type": "CHAdeMO",
+        "power_kw": 50,
+        "port_count": 1,
+        "current_type": "DC"
+      }
+    ]
+  },
+  {
+    "id": "2199cdea-fb20-45e6-afcd-f574394b56d0",
+    "slug": "ceylon-electricity-board-anuradhapura-anuradhapura-ocm-264387",
+    "name": "Ceylon Electricity Board - Anuradhapura",
+    "network": "chargeNET",
+    "city": "Anuradhapura",
+    "city_slug": "anuradhapura",
+    "corridors": [
+      "colombo-dambulla-anuradhapura"
+    ],
+    "address": "1871 Vidyala Mawatha, Anuradhapura, Anuradhapura",
+    "lat": 8.329665,
+    "lng": 80.406355,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=8.329665,80.406355",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-264387",
+      "phone": "0717219775",
+      "pricingNote": "Day : 83.08 LKR/kWh | Peak : 107.70 LKR/kWh | Off Peak : 51.29 LKR/kWh "
+    },
+    "connectors": [
+      {
+        "id": "30a67004-bf73-478f-a753-2340d2c6963f",
+        "type": "CHAdeMO",
+        "power_kw": 50,
+        "port_count": 1,
+        "current_type": "DC"
+      }
+    ]
+  },
+  {
+    "id": "a3e674a3-1c04-4892-a3d8-46e6ea1a8109",
+    "slug": "ceylon-electricity-board-pannipitiya-colombo-ocm-264386",
+    "name": "Ceylon Electricity Board - Pannipitiya",
+    "network": "chargeNET",
+    "city": "Colombo",
+    "city_slug": "colombo",
+    "corridors": [
+      "colombo-kandy",
+      "colombo-galle",
+      "colombo-negombo-airport",
+      "southern-expressway"
+    ],
+    "address": "370 High Level Rd, Pannipitiya 10230, Sri Lanka, Colombo",
+    "lat": 6.844901,
+    "lng": 79.940734,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.844901,79.940734",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-264386",
+      "phone": "0717219775 ",
+      "pricingNote": "Day : 83.08 LKR/kWh | Peak : 107.70 LKR/kWh | Off Peak : 51.29 LKR/kWh "
+    },
+    "connectors": [
+      {
+        "id": "c9c6ebff-e0b4-4352-a26e-84235d651da1",
+        "type": "CHAdeMO",
+        "power_kw": 50,
+        "port_count": 1,
+        "current_type": "DC"
+      }
+    ]
+  },
+  {
+    "id": "015548ce-f12e-4b6e-ad18-f2948ee83c56",
+    "slug": "ceylon-electricity-board-dehiwala-colombo-ocm-264385",
+    "name": "Ceylon Electricity Board - Dehiwala",
+    "network": "chargeNET",
+    "city": "Colombo",
+    "city_slug": "colombo",
+    "corridors": [
+      "colombo-kandy",
+      "colombo-galle",
+      "colombo-negombo-airport",
+      "southern-expressway"
+    ],
+    "address": "25 Council Ln, Dehiwala-Mount Lavinia, Colombo",
+    "lat": 6.862169,
+    "lng": 79.865126,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.862169,79.865126",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-264385",
+      "phone": "0717219775 ",
+      "pricingNote": "Day : 83.08 LKR/kWh | Peak : 107.70 LKR/kWh | Off Peak : 51.29 LKR/kWh "
+    },
+    "connectors": [
+      {
+        "id": "8c3c7255-1701-4994-aebb-e00d0f55d8a6",
+        "type": "CHAdeMO",
+        "power_kw": 50,
+        "port_count": 1,
+        "current_type": "DC"
+      }
+    ]
+  },
+  {
+    "id": "b3d263ec-b28b-4d10-a38a-c0268217e67b",
+    "slug": "mj-com-service-l2-charger-kandy-ocm-264384",
+    "name": "MJ.COM Service L2 Charger",
+    "network": "chargeNET",
+    "city": "Kandy",
+    "city_slug": "kandy",
+    "corridors": [
+      "colombo-kandy",
+      "kandy-nuwara-eliya"
+    ],
+    "address": "No 128, Nattarampotha, Kundasale, Kandy, Kandy",
+    "lat": 7.279592,
+    "lng": 80.67698,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=7.279592,80.676980",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-264384",
+      "phone": "0772267135",
+      "pricingNote": "70LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "3fd67557-a261-48ad-a2fb-11fa9c14a9cf",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "ae704d28-0680-40a3-aae2-bacdc6abe0d3",
+    "slug": "broad-auto-hybrid-service-katugastota-ocm-264383",
+    "name": "Broad Auto Hybrid Service",
+    "network": "chargeNET",
+    "city": "Katugastota",
+    "city_slug": "katugastota",
+    "corridors": [
+      "colombo-kandy",
+      "kandy-nuwara-eliya"
+    ],
+    "address": "Broad Auto Hybrid Service, Madawala Roadd, Polgolla, Katugastota., Katugastota",
+    "lat": 7.324777,
+    "lng": 80.644473,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=7.324777,80.644473",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-264383",
+      "phone": "0727453572",
+      "pricingNote": "120LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "3719e8b2-48d6-4942-a0da-58a88d0e85aa",
+        "type": "CHAdeMO",
+        "power_kw": 24,
+        "port_count": 1,
+        "current_type": "DC"
+      }
+    ]
+  },
+  {
+    "id": "fdeb0941-bd79-49a1-ac15-ed5131b9b1c8",
+    "slug": "chargenet-kandy-upali-kandy-ocm-264382",
+    "name": "ChargeNET - Kandy (Upali)",
+    "network": "chargeNET",
+    "city": "Kandy",
+    "city_slug": "kandy",
+    "corridors": [
+      "colombo-kandy",
+      "kandy-nuwara-eliya"
+    ],
+    "address": "No.44/10, Banabus road, Watapuluwa, Kandy, Kandy",
+    "lat": 7.314339,
+    "lng": 80.639056,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=7.314339,80.639056",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-264382",
+      "phone": "0727453572",
+      "parkingNotes": "PLEASE CALL PRIOR TO ARRIVAL",
+      "pricingNote": "70LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "015214cf-7ed4-4218-aae8-ec7abc1d9770",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "c1b40488-81f3-48bc-a39e-808318ea0e42",
+    "slug": "cinnamon-citadel-kandy-ocm-264381",
+    "name": "Cinnamon Citadel",
+    "network": "chargeNET",
+    "city": "Kandy",
+    "city_slug": "kandy",
+    "corridors": [
+      "colombo-kandy",
+      "kandy-nuwara-eliya"
+    ],
+    "address": "No. 124, Srimath Kuda Ratwatte Mawatha, Kandy, Kandy",
+    "lat": 7.305864,
+    "lng": 80.624421,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=7.305864,80.624421",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-264381",
+      "phone": "0812234365",
+      "pricingNote": "70LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "005e06fe-3403-41f3-a59b-cf5a91ded23e",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "0af4fb21-8238-4629-acc2-72dac8e72df9",
+    "slug": "signex-kiribathkubura-peradeniya-ocm-264380",
+    "name": "SIGNEX - Kiribathkubura",
+    "network": "chargeNET",
+    "city": "Peradeniya",
+    "city_slug": "peradeniya",
+    "corridors": [
+      "colombo-kandy",
+      "kandy-nuwara-eliya"
+    ],
+    "address": "No:363, Colombo Road, Kehelwala, Kiribathkubura, Peradeniya, Peradeniya",
+    "lat": 7.268414,
+    "lng": 80.580782,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=7.268414,80.580782",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-264380",
+      "phone": "0718705960",
+      "pricingNote": "70LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "5da5eafe-50fc-4435-a48d-df3ae5d7ab4f",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "7d749094-e229-43ab-acd5-360ab3c711cc",
+    "slug": "bupasha-holiday-bungalow-nawalapitiya-ocm-264379",
+    "name": "Bupasha Holiday Bungalow",
+    "network": "chargeNET",
+    "city": "Nawalapitiya",
+    "city_slug": "nawalapitiya",
+    "corridors": [],
+    "address": "Walliyakwatta, 2nd mile post, Ginigathhena road, Nawalapitiya, Nawalapitiya",
+    "lat": 7.051428,
+    "lng": 80.513352,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=7.051428,80.513352",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-264379",
+      "phone": "0727453572",
+      "pricingNote": "70LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "19602204-6e36-4463-a3ac-3efef23f512b",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "10808814-ab32-4d66-a998-c38219d09618",
+    "slug": "jayasiri-windscreen-house-mawanella-ocm-264378",
+    "name": "Jayasiri Windscreen House",
+    "network": "chargeNET",
+    "city": "Mawanella",
+    "city_slug": "mawanella",
+    "corridors": [
+      "colombo-kandy"
+    ],
+    "address": "No.607, Kandy road, Hingula, Mawanella, Mawanella",
+    "lat": 7.247725,
+    "lng": 80.465964,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=7.247725,80.465964",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-264378",
+      "phone": "0727453572",
+      "pricingNote": "120LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "2bb081aa-076b-4f4b-a39b-37c7012dbe99",
+        "type": "CHAdeMO",
+        "power_kw": 24,
+        "port_count": 1,
+        "current_type": "DC"
+      }
+    ]
+  },
+  {
+    "id": "50f765d7-d0a5-4668-a0b0-0e2eae78cafc",
+    "slug": "kandylines-equipment-catering-service-kegalle-ocm-264377",
+    "name": "Kandylines Equipment Catering Service",
+    "network": "chargeNET",
+    "city": "Kegalle",
+    "city_slug": "kegalle",
+    "corridors": [
+      "colombo-kandy"
+    ],
+    "address": "No. 40, Club Road, Kegalle, Kegalle",
+    "lat": 7.248294,
+    "lng": 80.341085,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=7.248294,80.341085",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-264377",
+      "phone": "0354354050",
+      "pricingNote": "70LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "7af90de6-3709-4e88-ade5-0f59beb72c14",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "d6b91795-3e84-4e68-a5fe-b0edceec64f7",
+    "slug": "currymuch-hotel-and-restaurant-nelundeniya-ocm-264376",
+    "name": "Currymuch Hotel and Restaurant",
+    "network": "chargeNET",
+    "city": "Nelundeniya",
+    "city_slug": "nelundeniya",
+    "corridors": [
+      "colombo-kandy"
+    ],
+    "address": "Palamagawa watta, Yattogoda, Nelundeniya, Nelundeniya",
+    "lat": 7.237251,
+    "lng": 80.27218,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=7.237251,80.272180",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-264376",
+      "phone": "0770555553"
+    },
+    "connectors": [
+      {
+        "id": "68d5afbf-84bf-462a-ad62-2e79d2b86d0f",
+        "type": "CHAdeMO",
+        "power_kw": 24,
+        "port_count": 1,
+        "current_type": "DC"
+      },
+      {
+        "id": "51e113c2-06ee-4903-a487-b7dea9436adc",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "3d99f9cb-b8f3-4c20-a1d9-552811bf18be",
+    "slug": "wedamadura-medicare-charging-station-narammala-ocm-264375",
+    "name": "Wedamadura Medicare Charging Station",
+    "network": "chargeNET",
+    "city": "Narammala",
+    "city_slug": "narammala",
+    "corridors": [
+      "colombo-dambulla-anuradhapura",
+      "colombo-kandy"
+    ],
+    "address": "Wedamadura, Kuliyapitiya Road,Narammala, Narammala",
+    "lat": 7.433629,
+    "lng": 80.211999,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=7.433629,80.211999",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-264375",
+      "phone": "0714976692"
+    },
+    "connectors": [
+      {
+        "id": "2a0cf7dc-a38b-4a91-acc0-d0c117071bd7",
+        "type": "CHAdeMO",
+        "power_kw": 24,
+        "port_count": 1,
+        "current_type": "DC"
+      },
+      {
+        "id": "ec8a86d2-44eb-47c4-a987-156d0e291c8c",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "25318c8a-e3dd-4bd6-a985-b07c2195d2bd",
+    "slug": "technokaru-dambulla-dambulla-ocm-264374",
+    "name": "Technokaru - Dambulla",
+    "network": "chargeNET",
+    "city": "Dambulla",
+    "city_slug": "dambulla",
+    "corridors": [
+      "colombo-dambulla-anuradhapura"
+    ],
+    "address": "Technokaru Private Limited, Dambulla, Dambulla",
+    "lat": 7.777798,
+    "lng": 80.661148,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=7.777798,80.661148",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-264374",
+      "phone": "0773040370",
+      "pricingNote": "70LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "79f331ab-1d77-42a7-aeca-1cbab6a1e9ea",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "67053723-44d2-4125-a3d4-15c461115c4c",
+    "slug": "wood-house-karuwalagaswewa-karuwalagaswewa-ocm-264373",
+    "name": "Wood House Karuwalagaswewa",
+    "network": "chargeNET",
+    "city": "Karuwalagaswewa",
+    "city_slug": "karuwalagaswewa",
+    "corridors": [],
+    "address": "639/D, Palugassegama, Karuwalagaswewa, Karuwalagaswewa",
+    "lat": 8.174627,
+    "lng": 80.079467,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=8.174627,80.079467",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-264373",
+      "phone": "0772920991",
+      "pricingNote": "70LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "16937e53-0188-44c5-ac9c-7a0ee910803f",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "c4caf112-b371-4794-ab7d-1ea86c865675",
+    "slug": "habarana-village-by-cinnamon-habarana-ocm-264372",
+    "name": "Habarana Village by Cinnamon",
+    "network": "chargeNET",
+    "city": "Habarana",
+    "city_slug": "habarana",
+    "corridors": [],
+    "address": "PO Box 01, Habarana, Habarana",
+    "lat": 8.0374,
+    "lng": 80.751164,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=8.037400,80.751164",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-264372",
+      "phone": "0662270047",
+      "pricingNote": "70LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "e108912c-da5e-4748-a4cc-9b9c99d3c204",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      },
+      {
+        "id": "e249deb6-1993-48cf-a9c7-1ee68c9fa004",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "1a8df731-295e-4e31-af10-c8394a103165",
+    "slug": "slnp-filling-station-trincomalee-ocm-264371",
+    "name": "SLNP Filling Station",
+    "network": "chargeNET",
+    "city": "Trincomalee",
+    "city_slug": "trincomalee",
+    "corridors": [],
+    "address": "SLNP Filling Station, No.155, 6th Mile Post, Nilaveli Main Road, Trincomalee, Trincomalee",
+    "lat": 8.628332,
+    "lng": 81.205498,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=8.628332,81.205498",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-264371",
+      "pricingNote": "70LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "24f28155-c50e-437f-acb7-a9fc10e42d26",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "f2286d64-9297-4065-a526-e8ea68085743",
+    "slug": "trinco-blu-by-cinnamon-trincomalee-ocm-264370",
+    "name": "Trinco Blu by Cinnamon",
+    "network": "chargeNET",
+    "city": "Trincomalee",
+    "city_slug": "trincomalee",
+    "corridors": [],
+    "address": "Sampaltive Post, Uppuveli, Trincomalee, Trincomalee",
+    "lat": 8.617832,
+    "lng": 81.217502,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=8.617832,81.217502",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-264370",
+      "phone": "0262222307",
+      "pricingNote": "70LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "7f9ef732-d44a-4353-a87e-3cf4c1817873",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "f24992c2-2feb-4813-a5c9-31b1f3c5ca07",
+    "slug": "riviera-resort-batticaloa-ocm-264369",
+    "name": "Riviera Resort",
+    "network": "chargeNET",
+    "city": "Batticaloa",
+    "city_slug": "batticaloa",
+    "corridors": [],
+    "address": "Riviera Resort, New Dutch Bar Road Kallady, Batticaloa, Batticaloa",
+    "lat": 7.720057,
+    "lng": 81.710127,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=7.720057,81.710127",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-264369",
+      "phone": "0654929165",
+      "pricingNote": "70LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "79a312f4-4c2f-4a20-a3ec-caab7465bac6",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "06bd38b6-20d6-40a7-a10a-c642fbdda036",
+    "slug": "evtopuppoint-wellawaya-wellawaya-ocm-264368",
+    "name": "EVTopUpPoint - Wellawaya",
+    "network": "chargeNET",
+    "city": "Wellawaya",
+    "city_slug": "wellawaya",
+    "corridors": [],
+    "address": "No.100, Yalabowa, Wellawaya, Wellawaya",
+    "lat": 6.719211,
+    "lng": 81.104559,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.719211,81.104559",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-264368",
+      "phone": "0777909498",
+      "pricingNote": "70LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "17347c38-e4ff-483d-adbb-083eaf4cd123",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "683ed022-a673-4f6b-a067-1995018da98e",
+    "slug": "cinnamon-wild-yala-tissamaharama-ocm-263927",
+    "name": "Cinnamon Wild - Yala",
+    "network": "chargeNET",
+    "city": "Tissamaharama",
+    "city_slug": "tissamaharama",
+    "corridors": [],
+    "address": "PO Box 01, Kirinda, Tissamaharama,, Tissamaharama",
+    "lat": 6.259202,
+    "lng": 81.404695,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.259202,81.404695",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263927",
+      "phone": "0112306600",
+      "pricingNote": "70LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "effa876d-aece-4bd4-a34e-eca9394aa252",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "f47a6ec2-2a0d-4278-a654-8053f4ab189b",
+    "slug": "mev-matara-ev-charging-station-matara-ocm-263926",
+    "name": "MEV Matara EV Charging Station",
+    "network": "chargeNET",
+    "city": "Matara",
+    "city_slug": "matara",
+    "corridors": [
+      "colombo-galle",
+      "southern-expressway"
+    ],
+    "address": "No. 92/1, Yehiya Road, Issadeen Town, Matara, Matara",
+    "lat": 5.955081,
+    "lng": 80.524226,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=5.955081,80.524226",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263926",
+      "phone": "0710168151"
+    },
+    "connectors": [
+      {
+        "id": "b43dd80a-8531-40c5-ae5b-422b47c2adc3",
+        "type": "CHAdeMO",
+        "power_kw": 24,
+        "port_count": 1,
+        "current_type": "DC"
+      },
+      {
+        "id": "a0bc9bef-3aac-488f-a8b0-6c72ba6d6036",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "fb7b03db-2e5f-496c-a0b0-3bbc3030a55c",
+    "slug": "ev-matara-malimbda-station-matara-ocm-263925",
+    "name": "EV Matara Malimbda Station",
+    "network": "chargeNET",
+    "city": "Matara",
+    "city_slug": "matara",
+    "corridors": [
+      "colombo-galle",
+      "southern-expressway"
+    ],
+    "address": "Tankiya Kade, Malimbada, Matara, Matara",
+    "lat": 6.005925,
+    "lng": 80.518237,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.005925,80.518237",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263925",
+      "phone": "0743644257"
+    },
+    "connectors": [
+      {
+        "id": "985d42b2-b6c9-478d-a43a-ea0bee79e415",
+        "type": "CHAdeMO",
+        "power_kw": 24,
+        "port_count": 1,
+        "current_type": "DC"
+      },
+      {
+        "id": "a201fe69-60d4-43be-afc3-7ea950a81f37",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "031b5181-84e7-4613-a1b4-55ba6ff22a52",
+    "slug": "hikka-tranz-by-cinnamon-hikkaduwa-ocm-263924",
+    "name": "Hikka Tranz by Cinnamon",
+    "network": "chargeNET",
+    "city": "Hikkaduwa",
+    "city_slug": "hikkaduwa",
+    "corridors": [
+      "colombo-galle",
+      "southern-expressway"
+    ],
+    "address": "Galle Road, Hikkaduwa, Hikkaduwa",
+    "lat": 6.131581,
+    "lng": 80.101109,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.131581,80.101109",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263924",
+      "phone": "0912277188",
+      "pricingNote": "70LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "23e69ad5-33b2-41da-a2eb-7170536de09b",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "6ce49ff9-8258-4d14-a4b2-ebc341fb3e2e",
+    "slug": "canowin-arcade-welipenna-northbound-rest-stop-welipenna-ocm-263923",
+    "name": "Canowin Arcade Welipenna - Northbound Rest Stop",
+    "network": "chargeNET",
+    "city": "Welipenna",
+    "city_slug": "welipenna",
+    "corridors": [],
+    "address": "Canowin Arcade Welipenna, Welipenna",
+    "lat": 6.469595,
+    "lng": 80.076804,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.469595,80.076804",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263923",
+      "phone": "0703727242"
+    },
+    "connectors": [
+      {
+        "id": "21d134c9-8d62-488c-ae6f-7c00c6012624",
+        "type": "CHAdeMO",
+        "power_kw": 24,
+        "port_count": 1,
+        "current_type": "DC"
+      },
+      {
+        "id": "6480b7dc-e2cc-430b-aecf-42c4b784ec9a",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "67ff01ba-86b8-4c27-a306-08cce5c71e50",
+    "slug": "canowin-arcade-welipenna-southbound-rest-stop-welipenna-ocm-263922",
+    "name": "Canowin Arcade Welipenna - Southbound Rest Stop",
+    "network": "chargeNET",
+    "city": "Welipenna",
+    "city_slug": "welipenna",
+    "corridors": [],
+    "address": "Canowin Arcade Welipenna, Welipenna",
+    "lat": 6.468381,
+    "lng": 80.079442,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.468381,80.079442",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263922"
+    },
+    "connectors": [
+      {
+        "id": "76fde48b-4e07-4ce1-a516-cae402830c43",
+        "type": "CHAdeMO",
+        "power_kw": 24,
+        "port_count": 1,
+        "current_type": "DC"
+      },
+      {
+        "id": "d16e4693-c9c9-4f9e-a137-1e983e5a2565",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "282c6254-be47-4a4d-a29c-392a69d13292",
+    "slug": "us-power-dharga-town-beruwala-ocm-263921",
+    "name": "US Power-Dharga Town",
+    "network": "chargeNET",
+    "city": "Beruwala",
+    "city_slug": "beruwala",
+    "corridors": [
+      "colombo-galle"
+    ],
+    "address": "Thiloka Holdings, Galhena Junction, Beruwala, Beruwala",
+    "lat": 6.452957,
+    "lng": 80.00526,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.452957,80.005260",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263921",
+      "phone": "0777300688",
+      "pricingNote": "70LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "31ca221f-0023-4d88-ae68-2dd30513c92f",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "37421eb0-7ba0-49b7-a6ec-bcbc87c71d6f",
+    "slug": "cinnamon-bey-beruwala-beruwala-ocm-263920",
+    "name": "Cinnamon Bey Beruwala",
+    "network": "chargeNET",
+    "city": "Beruwala",
+    "city_slug": "beruwala",
+    "corridors": [
+      "colombo-galle"
+    ],
+    "address": "Moragalla, Beruwala, Beruwala",
+    "lat": 6.453021,
+    "lng": 79.979026,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.453021,79.979026",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263920",
+      "phone": "0342297000",
+      "pricingNote": "70LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "8ba6d59a-2ccf-4646-ae69-05d9c03dd967",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "4ae15ac2-5b9e-4943-a7b2-a7daea060a1d",
+    "slug": "fonseka-charging-station-payagala-ocm-263919",
+    "name": "Fonseka Charging Station",
+    "network": "chargeNET",
+    "city": "Payagala",
+    "city_slug": "payagala",
+    "corridors": [
+      "colombo-galle"
+    ],
+    "address": "2/82, Viharakanda Road, Maha Payagala, Payagala, Payagala",
+    "lat": 6.527728,
+    "lng": 79.979074,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.527728,79.979074",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263919",
+      "phone": "0778967331",
+      "pricingNote": "70LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "898fe4f9-807f-45ba-aab2-d4b4a813f9ef",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "3c7d152e-4b8c-4581-aefb-e71b80215667",
+    "slug": "citrus-waskaduwa-kalutara-ocm-263918",
+    "name": "Citrus Waskaduwa",
+    "network": "chargeNET",
+    "city": "Kalutara",
+    "city_slug": "kalutara",
+    "corridors": [
+      "colombo-galle"
+    ],
+    "address": "427 Samanthara Rd, Waskaduwa, Kalutara",
+    "lat": 6.62528,
+    "lng": 79.942203,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.625280,79.942203",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263918",
+      "phone": "0347634634",
+      "pricingNote": "70LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "20128114-3939-4149-a7a0-ebfc2d95e4ee",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      },
+      {
+        "id": "fd86b2f1-d67c-4564-a07a-f77431f84577",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "22e9fabe-161e-4a3c-a894-e4424a5478e8",
+    "slug": "ellakkala-ev-charging-station-pasyala-ocm-263912",
+    "name": "Ellakkala EV Charging Station",
+    "network": "chargeNET",
+    "city": "Pasyala",
+    "city_slug": "pasyala",
+    "corridors": [
+      "colombo-kandy"
+    ],
+    "address": "No.134C, Nahallawatta, Ellakkala., Pasyala",
+    "lat": 7.146629,
+    "lng": 80.131489,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=7.146629,80.131489",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263912",
+      "phone": "0727453572"
+    },
+    "connectors": [
+      {
+        "id": "7442af7f-e9cd-4209-ac47-95f29c9a27d9",
+        "type": "CHAdeMO",
+        "power_kw": 24,
+        "port_count": 1,
+        "current_type": "DC"
+      },
+      {
+        "id": "abbaaa62-9b7d-4b8a-ab1a-34bbd90813ec",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "3b852b9f-9319-4cfb-ac82-dc0594f45a8c",
+    "slug": "veyangoda-l2-charger-veyangoda-ocm-263911",
+    "name": "Veyangoda L2 Charger",
+    "network": "chargeNET",
+    "city": "Veyangoda",
+    "city_slug": "veyangoda",
+    "corridors": [
+      "colombo-kandy"
+    ],
+    "address": "No 162/5, Walpitamulla, Dewalapola, Veyangoda , Veyangoda",
+    "lat": 7.160938,
+    "lng": 80.013516,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=7.160938,80.013516",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263911",
+      "phone": "0773879037",
+      "pricingNote": "80LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "04f45b9d-49bd-43c2-a400-acca398aed9a",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "1a5adcde-15c0-4eff-ab68-0091177b6a17",
+    "slug": "nkr-minuwangoda-minuwangoda-ocm-263910",
+    "name": "NKR Minuwangoda",
+    "network": "chargeNET",
+    "city": "Minuwangoda",
+    "city_slug": "minuwangoda",
+    "corridors": [
+      "colombo-negombo-airport"
+    ],
+    "address": "No : 459/D, MAHAGAM, HORAMPELLA, MINUWANGODA, Minuwangoda",
+    "lat": 7.178722,
+    "lng": 79.972742,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=7.178722,79.972742",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263910",
+      "phone": "0779442113",
+      "pricingNote": "120LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "ccffd304-9366-40e3-a80a-60712ecd08d7",
+        "type": "CHAdeMO",
+        "power_kw": 24,
+        "port_count": 1,
+        "current_type": "DC"
+      }
+    ]
+  },
+  {
+    "id": "82c8b6ab-4157-40e8-a918-2b1907c79a67",
+    "slug": "kurana-negambo-station-negombo-ocm-263909",
+    "name": "Kurana Negambo Station",
+    "network": "chargeNET",
+    "city": "Negombo",
+    "city_slug": "negombo",
+    "corridors": [
+      "colombo-negombo-airport"
+    ],
+    "address": "No 801A, Negombo Road, Kurana, Negombo",
+    "lat": 7.18682,
+    "lng": 79.859537,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=7.186820,79.859537",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263909",
+      "phone": "0775352759",
+      "pricingNote": "120LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "9f4f2545-5edc-464d-a6cc-f4373556047e",
+        "type": "CHAdeMO",
+        "power_kw": 24,
+        "port_count": 1,
+        "current_type": "DC"
+      }
+    ]
+  },
+  {
+    "id": "c94af2d3-391f-4696-acc9-0ed405b4eff7",
+    "slug": "k-zone-ja-ela-ja-ela-ocm-263908",
+    "name": "K-Zone Ja-Ela",
+    "network": "chargeNET",
+    "city": "Ja-Ela",
+    "city_slug": "ja-ela",
+    "corridors": [
+      "colombo-negombo-airport"
+    ],
+    "address": "K Zone, Chilaw - Colombo Main Road, Kapuwatta, Ja-Ela, Ja-Ela",
+    "lat": 7.059902,
+    "lng": 79.896514,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=7.059902,79.896514",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263908",
+      "phone": "0770 555 553"
+    },
+    "connectors": [
+      {
+        "id": "144b8b2e-b2fd-4e08-a78d-f28a7a465bc3",
+        "type": "CHAdeMO",
+        "power_kw": 24,
+        "port_count": 1,
+        "current_type": "DC"
+      },
+      {
+        "id": "c4327c06-cae7-47d4-aaef-0163ec3a2410",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "abe44e81-7a7e-49ff-a056-5f2dfcaa2af7",
+    "slug": "saninro-hotel-ragama-ocm-263907",
+    "name": "Saninro Hotel",
+    "network": "chargeNET",
+    "city": "Ragama",
+    "city_slug": "ragama",
+    "corridors": [
+      "colombo-kandy"
+    ],
+    "address": "No : 7, Ketagawatte Road, Ragama., Ragama",
+    "lat": 7.029967,
+    "lng": 79.923002,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=7.029967,79.923002",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263907",
+      "phone": "0337 634000"
+    },
+    "connectors": [
+      {
+        "id": "55e308d8-8b09-4d60-a8cf-66b386fee901",
+        "type": "CHAdeMO",
+        "power_kw": 24,
+        "port_count": 1,
+        "current_type": "DC"
+      },
+      {
+        "id": "1fe6a000-d545-453f-a2f1-e649c811d0e2",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "291a19f1-411a-4e6b-ad52-e7f8f375cd3f",
+    "slug": "strogella-restaurant-kadawatha-gampaha-ocm-263906",
+    "name": "Strogella Restaurant - Kadawatha",
+    "network": "chargeNET",
+    "city": "Gampaha",
+    "city_slug": "gampaha",
+    "corridors": [
+      "colombo-kandy"
+    ],
+    "address": "Strogella Restaurant, Ganemulla Road, Kadawatha, Gampaha",
+    "lat": 7.006389,
+    "lng": 79.954388,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=7.006389,79.954388",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263906",
+      "phone": "0773979214"
+    },
+    "connectors": [
+      {
+        "id": "5aa17677-3a96-4e3d-a1ff-59b511fb71f5",
+        "type": "CHAdeMO",
+        "power_kw": 24,
+        "port_count": 1,
+        "current_type": "DC"
+      },
+      {
+        "id": "fd4f83a5-1302-4e88-a968-6adb3114d60f",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      },
+      {
+        "id": "4ad470cb-889f-45d8-ab29-c62d13ce82ad",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "90c6ca18-2787-4bab-a80b-c2ad2efe417d",
+    "slug": "ioc-wattala-colombo-ocm-263905",
+    "name": "IOC - Wattala",
+    "network": "chargeNET",
+    "city": "Colombo",
+    "city_slug": "colombo",
+    "corridors": [
+      "colombo-kandy",
+      "colombo-galle",
+      "colombo-negombo-airport",
+      "southern-expressway"
+    ],
+    "address": "Lanka IOC Petrol Shed, No 180, Station Rd, Hunupitiya, Wattala, Colombo",
+    "lat": 6.988686,
+    "lng": 79.89691,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.988686,79.896910",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263905",
+      "phone": "0770555553",
+      "pricingNote": "120LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "214da6e2-1482-466f-a880-a1e265bd8db5",
+        "type": "CHAdeMO",
+        "power_kw": 24,
+        "port_count": 1,
+        "current_type": "DC"
+      }
+    ]
+  },
+  {
+    "id": "3f32ab3f-f3dc-4e15-a47f-4285c9dc8cdf",
+    "slug": "k-zone-moratuwa-colombo-ocm-263903",
+    "name": "K-Zone Moratuwa",
+    "network": "chargeNET",
+    "city": "Colombo",
+    "city_slug": "colombo",
+    "corridors": [
+      "colombo-kandy",
+      "colombo-galle",
+      "colombo-negombo-airport",
+      "southern-expressway"
+    ],
+    "address": "No. 340, Galle Road, Katubedda, Moratuwa, Colombo",
+    "lat": 6.79517,
+    "lng": 79.887414,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.795170,79.887414",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263903",
+      "phone": "0770 555 553"
+    },
+    "connectors": [
+      {
+        "id": "f90fbe2c-87bb-4fef-a551-3a7481196aaa",
+        "type": "CHAdeMO",
+        "power_kw": 24,
+        "port_count": 1,
+        "current_type": "DC"
+      },
+      {
+        "id": "0dd743b8-836a-441f-a629-40a3624bc376",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "05f30dea-46e3-4d4a-af95-27385969f4ce",
+    "slug": "slintec-nanotechnology-science-park-colombo-ocm-263901",
+    "name": "SLINTEC, Nanotechnology & Science Park",
+    "network": "chargeNET",
+    "city": "Colombo",
+    "city_slug": "colombo",
+    "corridors": [
+      "colombo-kandy",
+      "colombo-galle",
+      "colombo-negombo-airport",
+      "southern-expressway"
+    ],
+    "address": "SLINTEC, Nanotechnology & Science Park, Mahewatta, Pitipana, Homagama , Colombo",
+    "lat": 6.825838,
+    "lng": 80.038067,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.825838,80.038067",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263901",
+      "phone": "0773671399"
+    },
+    "connectors": [
+      {
+        "id": "1bc2cdab-e630-462d-a56d-38ab96b92b38",
+        "type": "CHAdeMO",
+        "power_kw": 24,
+        "port_count": 1,
+        "current_type": "DC"
+      },
+      {
+        "id": "e266bd1a-ca25-421c-a3d6-6f8877661b6f",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "689410c4-4fc9-49ff-a2c9-cae5976dba87",
+    "slug": "kinro-ev-ev-chargers-colombo-ocm-263899",
+    "name": "KINRO EV EV Chargers",
+    "network": "chargeNET",
+    "city": "Colombo",
+    "city_slug": "colombo",
+    "corridors": [
+      "colombo-kandy",
+      "colombo-galle",
+      "colombo-negombo-airport",
+      "southern-expressway"
+    ],
+    "address": "416/6A High level Rd, Makumbura, Pannipitiya., Colombo",
+    "lat": 6.838691,
+    "lng": 79.978878,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.838691,79.978878",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263899",
+      "phone": "0774448232"
+    },
+    "connectors": [
+      {
+        "id": "099a6871-84f8-4197-a041-693278e0cc98",
+        "type": "CHAdeMO",
+        "power_kw": 24,
+        "port_count": 1,
+        "current_type": "DC"
+      },
+      {
+        "id": "67d9d511-87b2-464d-ac9c-85da18ed87af",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "a1692ca9-4d0e-4c20-a4c3-6e118d30fa3a",
+    "slug": "shanthi-plastic-colombo-ocm-263896",
+    "name": "Shanthi Plastic",
+    "network": "chargeNET",
+    "city": "Colombo",
+    "city_slug": "colombo",
+    "corridors": [
+      "colombo-kandy",
+      "colombo-galle",
+      "colombo-negombo-airport",
+      "southern-expressway"
+    ],
+    "address": "Shanthi Plastic (Pvt) Ltd. Kawdana broadway, Dehiwala, Colombo",
+    "lat": 6.842562,
+    "lng": 79.884592,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.842562,79.884592",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263896",
+      "phone": "0759400017",
+      "pricingNote": "70LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "aa681d39-445c-4aef-ad6f-1b38de4629e6",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "a83da1fc-d318-4db4-a1a1-287335dca61c",
+    "slug": "ioc-battaramulla-colombo-ocm-263894",
+    "name": "IOC - Battaramulla",
+    "network": "chargeNET",
+    "city": "Colombo",
+    "city_slug": "colombo",
+    "corridors": [
+      "colombo-kandy",
+      "colombo-galle",
+      "colombo-negombo-airport",
+      "southern-expressway"
+    ],
+    "address": "404/5A, Kaduwela Rd , Thalangama North, Battaramulla, Colombo",
+    "lat": 6.908449,
+    "lng": 79.939249,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.908449,79.939249",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263894",
+      "phone": "0115 551 551",
+      "pricingNote": "120LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "104d75fa-9adb-4bb9-a0ff-85099773dbf3",
+        "type": "CHAdeMO",
+        "power_kw": 24,
+        "port_count": 1,
+        "current_type": "DC"
+      }
+    ]
+  },
+  {
+    "id": "380d5521-55e8-484d-a140-997c95b27e84",
+    "slug": "vortex-energy-colombo-ocm-263892",
+    "name": "Vortex Energy",
+    "network": "chargeNET",
+    "city": "Colombo",
+    "city_slug": "colombo",
+    "corridors": [
+      "colombo-kandy",
+      "colombo-galle",
+      "colombo-negombo-airport",
+      "southern-expressway"
+    ],
+    "address": "No. 57, Pereira Lane, Colombo 06, Colombo",
+    "lat": 6.870945,
+    "lng": 79.865281,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.870945,79.865281",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263892",
+      "phone": "0704101258"
+    },
+    "connectors": [
+      {
+        "id": "adbcbb24-b1bb-4747-ac99-28b69f766891",
+        "type": "CHAdeMO",
+        "power_kw": 24,
+        "port_count": 1,
+        "current_type": "DC"
+      },
+      {
+        "id": "2160cf38-5d5a-42c2-ab6e-411be5d0b452",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "ee586d2e-f675-4054-a386-380b39f234e4",
+    "slug": "ioc-horton-place-colombo-ocm-263891",
+    "name": "IOC - Horton Place",
+    "network": "chargeNET",
+    "city": "Colombo",
+    "city_slug": "colombo",
+    "corridors": [
+      "colombo-kandy",
+      "colombo-galle",
+      "colombo-negombo-airport",
+      "southern-expressway"
+    ],
+    "address": "Lanka IOC Fuel Filling Station, Horton Place, Colombo",
+    "lat": 6.911454,
+    "lng": 79.865122,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.911454,79.865122",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263891",
+      "phone": "0770555553",
+      "pricingNote": "120LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "c0768843-14d9-4350-a3f2-5771141ee1ff",
+        "type": "CHAdeMO",
+        "power_kw": 24,
+        "port_count": 1,
+        "current_type": "DC"
+      }
+    ]
+  },
+  {
+    "id": "cd916d3a-fc5a-4b31-afef-cc340e1a908d",
+    "slug": "ocean-combine-pvt-ltd-colombo-ocm-263890",
+    "name": "Ocean Combine (Pvt) Ltd",
+    "network": "chargeNET",
+    "city": "Colombo",
+    "city_slug": "colombo",
+    "corridors": [
+      "colombo-kandy",
+      "colombo-galle",
+      "colombo-negombo-airport",
+      "southern-expressway"
+    ],
+    "address": "No. 49, Kopiyawatta Rd., Colombo 9, Colombo",
+    "lat": 6.933625,
+    "lng": 79.879157,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.933625,79.879157",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263890",
+      "phone": "0702233000",
+      "pricingNote": "120LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "ecddc886-0158-4a55-a118-fdfef95e3669",
+        "type": "CHAdeMO",
+        "power_kw": 18,
+        "port_count": 1,
+        "current_type": "DC"
+      }
+    ]
+  },
+  {
+    "id": "07a6740a-3533-42ce-a895-ed28bb825d5a",
+    "slug": "trace-expert-city-maradana-road-colombo-10-colombo-ocm-263889",
+    "name": "TRACE Expert City, Maradana Road, Colombo 10",
+    "network": "chargeNET",
+    "city": "Colombo",
+    "city_slug": "colombo",
+    "corridors": [
+      "colombo-kandy",
+      "colombo-galle",
+      "colombo-negombo-airport",
+      "southern-expressway"
+    ],
+    "address": "TRACE Expert City, Maradana Road, Colombo 10, Colombo",
+    "lat": 6.929361,
+    "lng": 79.861044,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.929361,79.861044",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263889",
+      "phone": "0115 551 551"
+    },
+    "connectors": [
+      {
+        "id": "7ff1b151-6330-4c64-a82b-53fc36349a36",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 2,
+        "current_type": "AC"
+      },
+      {
+        "id": "48990802-c712-4321-a98a-a5315f03171c",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      },
+      {
+        "id": "2eef5514-652c-447d-aab1-eaba2311d8ac",
+        "type": "CHAdeMO",
+        "power_kw": 24,
+        "port_count": 2,
+        "current_type": "DC"
+      }
+    ]
+  },
+  {
+    "id": "81352791-a89f-4bb9-a55b-f05767cc485f",
+    "slug": "colombo-city-centre-colombo-ocm-263888",
+    "name": "Colombo City Centre",
+    "network": "chargeNET",
+    "city": "Colombo",
+    "city_slug": "colombo",
+    "corridors": [
+      "colombo-kandy",
+      "colombo-galle",
+      "colombo-negombo-airport",
+      "southern-expressway"
+    ],
+    "address": "137, Sir James Pieris Mawatha Colombo 02, Sri Lanka, Colombo",
+    "lat": 6.917504,
+    "lng": 79.855799,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.917504,79.855799",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263888",
+      "phone": "0770555553"
+    },
+    "connectors": [
+      {
+        "id": "c91d81d0-e373-4e32-aaff-896380026fbb",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      },
+      {
+        "id": "6fb5128b-9c64-4333-ac9d-2a04f0f2f3ca",
+        "type": "CHAdeMO",
+        "power_kw": 24,
+        "port_count": 1,
+        "current_type": "DC"
+      }
+    ]
+  },
+  {
+    "id": "ad5fc76d-d453-4276-ac4b-bdcc8079b0aa",
+    "slug": "araliya-carpark-colombo-ocm-263887",
+    "name": "Araliya Carpark",
+    "network": "chargeNET",
+    "city": "Colombo",
+    "city_slug": "colombo",
+    "corridors": [
+      "colombo-kandy",
+      "colombo-galle",
+      "colombo-negombo-airport",
+      "southern-expressway"
+    ],
+    "address": " No89, Galle Road, Colombo 03, Colombo",
+    "lat": 6.916571,
+    "lng": 79.84932,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.916571,79.849320",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263887",
+      "phone": "0112152179",
+      "pricingNote": "80LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "64e79a45-f73c-46f4-a552-8c569cd5421c",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
+    "id": "1023d88c-4f74-4fd9-a5ac-67084a26f9a4",
+    "slug": "fairway-colombo-colombo-ocm-263886",
+    "name": "Fairway Colombo",
+    "network": "chargeNET",
+    "city": "Colombo",
+    "city_slug": "colombo",
+    "corridors": [
+      "colombo-kandy",
+      "colombo-galle",
+      "colombo-negombo-airport",
+      "southern-expressway"
+    ],
+    "address": "No. 7, Hospital Street, Colombo 01., Colombo",
+    "lat": 6.93374,
+    "lng": 79.844105,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.933740,79.844105",
+    "is_24_hours": false,
+    "current_status": "unknown",
+    "last_verified_at": null,
+    "metadata": {
+      "source": "Open Charge Map",
+      "sourceRef": "OCM-263886",
+      "phone": "0702440521",
+      "pricingNote": "80LKR/kWh"
+    },
+    "connectors": [
+      {
+        "id": "06e94e49-b64e-4920-a8e4-57f66c0e4ce1",
+        "type": "Type 2",
+        "power_kw": 6.6,
+        "port_count": 1,
+        "current_type": "AC"
+      }
+    ]
+  },
+  {
     "id": "5efd280d-0600-4f2a-a33c-70948a40cd71",
     "slug": "ev-fast-charging-station-borella-3690351891",
     "name": "EV Fast Charging Station",
@@ -64,14 +2416,14 @@
     },
     "connectors": [
       {
-        "id": "7b8b28b7-e922-4ff7-a430-d1a0d56ffb1b",
+        "id": "ced93174-5250-400c-aca9-75ffbbee5461",
         "type": "CCS2",
         "power_kw": 30,
         "port_count": 1,
         "current_type": "DC"
       },
       {
-        "id": "62f3d858-0c88-402f-a79f-945dd7ac84da",
+        "id": "ee5d023d-657f-4944-a526-0f36292d8c67",
         "type": "CHAdeMO",
         "power_kw": 30,
         "port_count": 1,
@@ -102,14 +2454,14 @@
     },
     "connectors": [
       {
-        "id": "b98bcc6f-e817-486d-ac19-2ce9b50912b4",
+        "id": "1c65e978-b641-442e-ae24-ca9312568357",
         "type": "CCS2",
         "power_kw": 30,
         "port_count": 1,
         "current_type": "DC"
       },
       {
-        "id": "d9b2f737-da9d-4ed4-af48-9e6d67683056",
+        "id": "8780ed37-5866-4049-a1b1-dfbd0f06e17c",
         "type": "CHAdeMO",
         "power_kw": 30,
         "port_count": 1,
@@ -180,44 +2532,6 @@
       },
       {
         "id": "916037ae-603e-4581-a2e9-8d323d6a21e2",
-        "type": "CHAdeMO",
-        "power_kw": 30,
-        "port_count": 1,
-        "current_type": "DC"
-      }
-    ]
-  },
-  {
-    "id": "bd81849a-8d79-4d19-a6b5-d6ad09087e58",
-    "slug": "fast-charging-station-kottawa-3944969223",
-    "name": "Fast Charging Station",
-    "network": "Green Frontiers",
-    "city": "Kottawa",
-    "city_slug": "kottawa",
-    "corridors": [
-      "colombo-galle"
-    ],
-    "address": "High Level Road, Kottawa",
-    "lat": 6.838699,
-    "lng": 79.978859,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.838699,79.978859",
-    "is_24_hours": false,
-    "current_status": "unknown",
-    "last_verified_at": null,
-    "metadata": {
-      "source": "OpenStreetMap",
-      "sourceRef": "node/3944969223"
-    },
-    "connectors": [
-      {
-        "id": "35022542-7f1c-45f4-a84e-7d9b6d61d387",
-        "type": "CCS2",
-        "power_kw": 30,
-        "port_count": 1,
-        "current_type": "DC"
-      },
-      {
-        "id": "a07863df-7e2e-475f-a4cd-8dbc84fb7bcd",
         "type": "CHAdeMO",
         "power_kw": 30,
         "port_count": 1,
@@ -388,38 +2702,6 @@
         "type": "Type 2",
         "power_kw": 7.4,
         "port_count": 1,
-        "current_type": "AC"
-      }
-    ]
-  },
-  {
-    "id": "23e7cece-55f4-47ef-a2d9-4043d915c9ba",
-    "slug": "ev-point-galle-4352148389",
-    "name": "Ev point",
-    "network": "Ev point",
-    "city": "Galle",
-    "city_slug": "galle",
-    "corridors": [
-      "colombo-galle",
-      "southern-expressway"
-    ],
-    "address": "Galle",
-    "lat": 6.051799,
-    "lng": 80.257893,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.051799,80.257893",
-    "is_24_hours": false,
-    "current_status": "unknown",
-    "last_verified_at": null,
-    "metadata": {
-      "source": "OpenStreetMap",
-      "sourceRef": "node/4352148389"
-    },
-    "connectors": [
-      {
-        "id": "20816089-1cdd-4b4a-a862-f7f0bcc2232a",
-        "type": "Type 2",
-        "power_kw": 7.4,
-        "port_count": 2,
         "current_type": "AC"
       }
     ]
@@ -704,37 +2986,6 @@
     ]
   },
   {
-    "id": "e4f76985-68d5-4b85-aaa4-aaf513e5f392",
-    "slug": "ev-charging-station-moratuwa-moratuwa-4451143993",
-    "name": "EV Charging Station — Moratuwa",
-    "network": "Independent",
-    "city": "Moratuwa",
-    "city_slug": "moratuwa",
-    "corridors": [
-      "colombo-galle"
-    ],
-    "address": "Moratuwa",
-    "lat": 6.795336,
-    "lng": 79.887081,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.795336,79.887081",
-    "is_24_hours": false,
-    "current_status": "unknown",
-    "last_verified_at": null,
-    "metadata": {
-      "source": "OpenStreetMap",
-      "sourceRef": "node/4451143993"
-    },
-    "connectors": [
-      {
-        "id": "9008d9ed-accf-4d16-ac16-6df4b3e14b42",
-        "type": "Type 2",
-        "power_kw": 7.4,
-        "port_count": 1,
-        "current_type": "AC"
-      }
-    ]
-  },
-  {
     "id": "ff04e4ce-1630-44c5-ad57-67e958c3b492",
     "slug": "ev-charging-station-peradeniya-peradeniya-4451144490",
     "name": "EV Charging Station — Peradeniya",
@@ -819,37 +3070,6 @@
     "connectors": [
       {
         "id": "beda3b9c-31f6-45b2-a994-d5be7d57f0dd",
-        "type": "Type 2",
-        "power_kw": 7.4,
-        "port_count": 1,
-        "current_type": "AC"
-      }
-    ]
-  },
-  {
-    "id": "8afab014-23f7-4c5b-a66e-dfc0bf135703",
-    "slug": "ev-charging-station-negombo-negombo-4451147391",
-    "name": "EV Charging Station — Negombo",
-    "network": "Independent",
-    "city": "Negombo",
-    "city_slug": "negombo",
-    "corridors": [
-      "colombo-negombo-airport"
-    ],
-    "address": "Negombo",
-    "lat": 7.186833,
-    "lng": 79.859619,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=7.186833,79.859619",
-    "is_24_hours": false,
-    "current_status": "unknown",
-    "last_verified_at": null,
-    "metadata": {
-      "source": "OpenStreetMap",
-      "sourceRef": "node/4451147391"
-    },
-    "connectors": [
-      {
-        "id": "4711b88d-2b2f-41f6-af3d-30140c2b8555",
         "type": "Type 2",
         "power_kw": 7.4,
         "port_count": 1,
@@ -1408,131 +3628,6 @@
     ]
   },
   {
-    "id": "bb979590-de8e-40d7-a9fb-cb6eafee5854",
-    "slug": "ceylon-electricity-board-dehiwala-mount-lavinia-5572310212",
-    "name": "Ceylon Electricity Board",
-    "network": "CEB",
-    "city": "Dehiwala-Mount Lavinia",
-    "city_slug": "dehiwala-mount-lavinia",
-    "corridors": [
-      "colombo-galle"
-    ],
-    "address": "Dehiwala-Mount Lavinia",
-    "lat": 6.844879,
-    "lng": 79.940811,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.844879,79.940811",
-    "is_24_hours": false,
-    "current_status": "unknown",
-    "last_verified_at": null,
-    "metadata": {
-      "source": "OpenStreetMap",
-      "sourceRef": "node/5572310212",
-      "parkingNotes": "ev.ceb.lk"
-    },
-    "connectors": [
-      {
-        "id": "9f957590-813d-4fcf-aed7-ac0f5bbdaed1",
-        "type": "Type 2",
-        "power_kw": 7.4,
-        "port_count": 1,
-        "current_type": "AC"
-      }
-    ]
-  },
-  {
-    "id": "6cc42172-076d-47c3-aa48-79c586632b7f",
-    "slug": "genso-kalutara-6660314507",
-    "name": "Genso",
-    "network": "Genso",
-    "city": "Kalutara",
-    "city_slug": "kalutara",
-    "corridors": [
-      "colombo-galle"
-    ],
-    "address": "Kalutara",
-    "lat": 6.468374,
-    "lng": 80.079289,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.468374,80.079289",
-    "is_24_hours": false,
-    "current_status": "unknown",
-    "last_verified_at": null,
-    "metadata": {
-      "source": "OpenStreetMap",
-      "sourceRef": "node/6660314507"
-    },
-    "connectors": [
-      {
-        "id": "5ebb80d9-7edb-434d-a9d5-80eb59b14416",
-        "type": "Type 2",
-        "power_kw": 7.4,
-        "port_count": 3,
-        "current_type": "AC"
-      }
-    ]
-  },
-  {
-    "id": "a8337e0d-d28d-49e7-addc-f3b7c0f284a4",
-    "slug": "genso-kalutara-7106447647",
-    "name": "Genso",
-    "network": "Genso",
-    "city": "Kalutara",
-    "city_slug": "kalutara",
-    "corridors": [
-      "colombo-galle"
-    ],
-    "address": "Kalutara",
-    "lat": 6.469559,
-    "lng": 80.07678,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.469559,80.076780",
-    "is_24_hours": false,
-    "current_status": "unknown",
-    "last_verified_at": null,
-    "metadata": {
-      "source": "OpenStreetMap",
-      "sourceRef": "node/7106447647"
-    },
-    "connectors": [
-      {
-        "id": "3c4f5750-643f-4d66-a004-d41f22e82f7b",
-        "type": "Type 2",
-        "power_kw": 7.4,
-        "port_count": 3,
-        "current_type": "AC"
-      }
-    ]
-  },
-  {
-    "id": "f8cfafe3-6c76-46b9-a658-0dc6f71f5f2c",
-    "slug": "ev-charging-station-nuwara-eliya-nuwara-eliya-11105632281",
-    "name": "EV Charging Station — Nuwara Eliya",
-    "network": "Independent",
-    "city": "Nuwara Eliya",
-    "city_slug": "nuwara-eliya",
-    "corridors": [
-      "kandy-nuwara-eliya"
-    ],
-    "address": "Nuwara Eliya",
-    "lat": 6.965909,
-    "lng": 80.771968,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.965909,80.771968",
-    "is_24_hours": false,
-    "current_status": "unknown",
-    "last_verified_at": null,
-    "metadata": {
-      "source": "OpenStreetMap",
-      "sourceRef": "node/11105632281"
-    },
-    "connectors": [
-      {
-        "id": "53468953-b75e-4267-a529-851ebef690ed",
-        "type": "Type 2",
-        "power_kw": 7.4,
-        "port_count": 1,
-        "current_type": "AC"
-      }
-    ]
-  },
-  {
     "id": "b0665439-1335-4c02-a08c-7d710cc5e9b0",
     "slug": "ev-charging-station-colombo-colombo-11180738152",
     "name": "EV Charging Station — Colombo",
@@ -1690,10 +3785,10 @@
     },
     "connectors": [
       {
-        "id": "2cd1da85-7de4-481e-abff-fb6b481f9e1b",
+        "id": "96c1b385-7818-4abd-a5ed-fdf38c5fa3ec",
         "type": "E-Bike / 3-Wheeler",
         "power_kw": 3.3,
-        "port_count": 1,
+        "port_count": 3,
         "current_type": "AC"
       }
     ]
@@ -1722,10 +3817,10 @@
     },
     "connectors": [
       {
-        "id": "cc19a84f-ca24-44ad-aea3-2aef197df8c2",
+        "id": "fa49af57-1d3d-4adf-a39b-bdc84794401e",
         "type": "E-Bike / 3-Wheeler",
         "power_kw": 3.3,
-        "port_count": 1,
+        "port_count": 3,
         "current_type": "AC"
       }
     ]
@@ -1754,10 +3849,10 @@
     },
     "connectors": [
       {
-        "id": "e6fd5760-961d-46ec-a2c4-4a296b11713c",
+        "id": "01eef108-67ff-48f2-afad-7afaee945824",
         "type": "E-Bike / 3-Wheeler",
         "power_kw": 3.3,
-        "port_count": 1,
+        "port_count": 3,
         "current_type": "AC"
       }
     ]
@@ -1789,10 +3884,10 @@
     },
     "connectors": [
       {
-        "id": "f008b479-b615-48e4-a443-1866f8863402",
+        "id": "13cf6069-c01a-4e00-a981-caa2e2295177",
         "type": "E-Bike / 3-Wheeler",
         "power_kw": 3.3,
-        "port_count": 1,
+        "port_count": 3,
         "current_type": "AC"
       }
     ]
@@ -1824,7 +3919,7 @@
     },
     "connectors": [
       {
-        "id": "6f1c2750-59c7-4b7e-a447-a4c20060217c",
+        "id": "2b3022db-f92c-4ac5-afaa-3f407ab106de",
         "type": "E-Bike / 3-Wheeler",
         "power_kw": 3.3,
         "port_count": 1,
@@ -1859,10 +3954,10 @@
     },
     "connectors": [
       {
-        "id": "ffeeec9f-1e2c-43b4-ae21-ecbb49ea8b13",
+        "id": "6202df10-f971-474d-a28f-54b84255ff9c",
         "type": "E-Bike / 3-Wheeler",
         "power_kw": 3.3,
-        "port_count": 1,
+        "port_count": 3,
         "current_type": "AC"
       }
     ]
@@ -1891,10 +3986,10 @@
     },
     "connectors": [
       {
-        "id": "840ee992-326b-4808-a2ca-18a93f3249ba",
+        "id": "8f207e4f-ab59-4d90-aa51-a73d3f3e30cb",
         "type": "E-Bike / 3-Wheeler",
         "power_kw": 3.3,
-        "port_count": 1,
+        "port_count": 3,
         "current_type": "AC"
       }
     ]
@@ -1921,10 +4016,10 @@
     },
     "connectors": [
       {
-        "id": "e4b48e7f-382c-4fa7-af8f-b349fddb252e",
+        "id": "3cb0eb25-55cc-4bdb-a977-e8442e2eafd7",
         "type": "E-Bike / 3-Wheeler",
         "power_kw": 3.3,
-        "port_count": 1,
+        "port_count": 3,
         "current_type": "AC"
       }
     ]
@@ -1954,10 +4049,10 @@
     },
     "connectors": [
       {
-        "id": "5db59214-5ad3-420a-adee-4950085dbd82",
+        "id": "35def603-1fe3-4a02-a79a-0694eb7cc0c6",
         "type": "E-Bike / 3-Wheeler",
         "power_kw": 3.3,
-        "port_count": 1,
+        "port_count": 3,
         "current_type": "AC"
       }
     ]
@@ -1984,10 +4079,10 @@
     },
     "connectors": [
       {
-        "id": "6958e4fe-e47c-4721-a4ce-d4e51adf30e5",
+        "id": "49ab4d5a-cb81-4eb6-abf6-12fbb97790fb",
         "type": "E-Bike / 3-Wheeler",
         "power_kw": 3.3,
-        "port_count": 1,
+        "port_count": 3,
         "current_type": "AC"
       }
     ]
@@ -2081,40 +4176,6 @@
     "connectors": [
       {
         "id": "ea7cf4a3-1573-4fd5-a7ff-a8bd2d1cf87c",
-        "type": "Type 2",
-        "power_kw": 7.4,
-        "port_count": 1,
-        "current_type": "AC"
-      }
-    ]
-  },
-  {
-    "id": "cd1fbf3b-6e23-43df-af58-abe0abb4a8ba",
-    "slug": "ev-charging-station-colombo-colombo-14275442080",
-    "name": "EV Charging Station — Colombo",
-    "network": "Independent",
-    "city": "Colombo",
-    "city_slug": "colombo",
-    "corridors": [
-      "colombo-kandy",
-      "colombo-galle",
-      "colombo-negombo-airport",
-      "southern-expressway"
-    ],
-    "address": "Colombo",
-    "lat": 6.929305,
-    "lng": 79.861099,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=6.929305,79.861099",
-    "is_24_hours": false,
-    "current_status": "unknown",
-    "last_verified_at": null,
-    "metadata": {
-      "source": "OpenStreetMap",
-      "sourceRef": "node/14275442080"
-    },
-    "connectors": [
-      {
-        "id": "98ff6c2c-e14c-40f7-a473-ee9a540d027e",
         "type": "Type 2",
         "power_kw": 7.4,
         "port_count": 1,
