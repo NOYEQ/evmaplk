@@ -10,10 +10,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"
   ).replace(/\/$/, "");
 
-  const [stations, cities] = await Promise.all([
-    getAllVerifiedStations(),
-    getCitySummaries(),
-  ]);
+  let stations: Awaited<ReturnType<typeof getAllVerifiedStations>> = [];
+  let cities: Awaited<ReturnType<typeof getCitySummaries>> = [];
+  try {
+    [stations, cities] = await Promise.all([
+      getAllVerifiedStations(),
+      getCitySummaries(),
+    ]);
+  } catch {
+    // Allow build to succeed even if DB env vars are not yet configured
+  }
 
   const staticRoutes: MetadataRoute.Sitemap = [
     {

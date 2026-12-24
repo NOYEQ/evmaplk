@@ -13,8 +13,12 @@ import {
 export const revalidate = 300;
 
 export async function generateStaticParams() {
-  const cities = await getCitySummaries();
-  return cities.map((c) => ({ city: c.citySlug }));
+  try {
+    const cities = await getCitySummaries();
+    return cities.map((c) => ({ city: c.citySlug }));
+  } catch {
+    return [];
+  }
 }
 
 export async function generateMetadata({

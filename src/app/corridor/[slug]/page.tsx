@@ -38,7 +38,12 @@ export default async function CorridorPage({
   const corridor = getCorridorBySlug(slug);
   if (!corridor) notFound();
 
-  const stations = await getStationsByCorridorSlug(slug);
+  let stations: Awaited<ReturnType<typeof getStationsByCorridorSlug>> = [];
+  try {
+    stations = await getStationsByCorridorSlug(slug);
+  } catch (error) {
+    console.error(`[CorridorPage:${slug}] Failed to load stations:`, error);
+  }
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-6 sm:px-6 sm:py-8">

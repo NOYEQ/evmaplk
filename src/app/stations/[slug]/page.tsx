@@ -29,8 +29,12 @@ import {
 export const revalidate = 300;
 
 export async function generateStaticParams() {
-  const stations = await getAllVerifiedStations();
-  return stations.map((s) => ({ slug: s.slug }));
+  try {
+    const stations = await getAllVerifiedStations();
+    return stations.map((s) => ({ slug: s.slug }));
+  } catch {
+    return [];
+  }
 }
 
 export async function generateMetadata({
