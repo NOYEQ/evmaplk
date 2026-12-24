@@ -1,10 +1,10 @@
 const BASE_PATH = "/evmaplk";
-const CACHE_NAME = "evmaplk-static-v2";
-const DATA_CACHE = "evmaplk-data-v2";
+const CACHE_NAME = "evmaplk-static-v3";
+const DATA_CACHE = "evmaplk-data-v3";
 const APP_SHELL = [
   BASE_PATH,
   `${BASE_PATH}/manifest.json`,
-  `${BASE_PATH}/icons/icon.svg`,
+  `${BASE_PATH}/icons/icon-192.png`,
 ];
 
 self.addEventListener("install", (event) => {

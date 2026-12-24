@@ -21,8 +21,13 @@ export const metadata: Metadata = {
   },
   manifest: withBasePath("/manifest.json"),
   icons: {
-    icon: withBasePath("/icons/icon.svg"),
-    apple: withBasePath("/icons/icon-192.png"),
+    icon: [
+      { url: withBasePath("/icons/favicon-32.png"), sizes: "32x32", type: "image/png" },
+      { url: withBasePath("/icons/icon-192.png"), sizes: "192x192", type: "image/png" },
+    ],
+    apple: [
+      { url: withBasePath("/icons/apple-touch-icon.png"), sizes: "180x180", type: "image/png" },
+    ],
   },
   applicationName: "EVMapLK",
   appleWebApp: {
@@ -37,6 +42,21 @@ export const metadata: Metadata = {
     title: "EVMapLK — Sri Lanka EV Charging Map & Live Status",
     description:
       "Cross-network EV charging station directory and crowdsourced reliability platform for Sri Lanka.",
+    images: [
+      {
+        url: `${canonicalBase}/og-image.png`,
+        width: 1200,
+        height: 630,
+        alt: "EVMapLK — Sri Lanka EV Charging Map & Live Status",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "EVMapLK — Sri Lanka EV Charging Map & Live Status",
+    description:
+      "Find CCS2, CHAdeMO, GB/T, Type 2, and wall-outlet EV chargers across Sri Lanka with live crowdsourced check-ins.",
+    images: [`${canonicalBase}/og-image.png`],
   },
 };
 

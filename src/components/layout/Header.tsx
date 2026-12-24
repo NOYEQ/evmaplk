@@ -1,8 +1,10 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Compass, MapPin, PlusCircle, Zap } from "lucide-react";
+import { Compass, MapPin, PlusCircle } from "lucide-react";
+import { withBasePath } from "@/lib/base-path";
 
 const NAV_LINKS = [
   { href: "/", label: "Map", icon: MapPin },
@@ -18,10 +20,18 @@ export function Header() {
       <div className="mx-auto flex h-14 max-w-7xl items-center justify-between gap-3 px-3 sm:px-5">
         <Link
           href="/"
-          className="flex min-h-[40px] items-center gap-2 rounded-lg pr-2 font-bold tracking-tight text-slate-900 dark:text-white"
+          className="flex min-h-[40px] items-center gap-2.5 rounded-lg pr-2 font-bold tracking-tight text-slate-900 dark:text-white"
         >
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-emerald-600 text-white shadow-sm">
-            <Zap className="h-4.5 w-4.5" aria-hidden="true" />
+          <span className="flex h-9 w-9 items-center justify-center overflow-hidden rounded-xl bg-white p-0.5 shadow-xs ring-1 ring-slate-200/80 dark:ring-slate-700">
+            <Image
+              src={withBasePath("/icons/icon-192.png")}
+              alt=""
+              width={32}
+              height={32}
+              unoptimized
+              priority
+              className="h-8 w-8 object-contain"
+            />
           </span>
           <span className="text-base sm:text-lg">
             EVMap<span className="text-emerald-600 dark:text-emerald-400">LK</span>
