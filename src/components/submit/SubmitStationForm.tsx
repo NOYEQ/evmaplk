@@ -156,7 +156,7 @@ export function SubmitStationForm() {
         </h2>
         <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">
           Thank you for helping Sri Lanka&apos;s EV community! We&apos;ll verify
-          the pin and connectors and publish it on EVMapLK shortly.
+          the pin and connectors and publish it on PowerEVLK shortly.
         </p>
         <div className="mt-5 flex flex-wrap justify-center gap-3">
           <Link

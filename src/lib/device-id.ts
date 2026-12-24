@@ -1,6 +1,6 @@
 "use client";
 
-const STORAGE_KEY = "evmaplk_anon_device_id";
+const STORAGE_KEY = "powerevlk_anon_device_id";
 
 export function getOrCreateDeviceId(): string {
   if (typeof window === "undefined") return "";

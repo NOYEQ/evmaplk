@@ -1,6 +1,6 @@
 import type { NextConfig } from "next";
 
-const BASE_PATH = "/evmaplk";
+const BASE_PATH = "/powerevlk";
 
 const nextConfig: NextConfig = {
   basePath: BASE_PATH,

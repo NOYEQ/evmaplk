@@ -34,7 +34,7 @@ export function Header() {
             />
           </span>
           <span className="text-base sm:text-lg">
-            EVMap<span className="text-emerald-600 dark:text-emerald-400">LK</span>
+            PowerEV<span className="text-emerald-600 dark:text-emerald-400">LK</span>
           </span>
         </Link>
 

@@ -1,6 +1,6 @@
-# EVMapLK — System Architecture & Implementation Reference
+# PowerEVLK — System Architecture & Implementation Reference
 
-**EVMapLK** is a web-first, offline-resilient **Progressive Web App (PWA)** for EV charging station discovery and crowdsourced reliability across Sri Lanka. It is backed by **Supabase (PostgreSQL + PostGIS)** with **no image storage** and **no live battery percentage (SoC)** in Phase 1, designed so a future **Flutter** mobile app plugs directly into the same database views and RPCs.
+**PowerEVLK** is a web-first, offline-resilient **Progressive Web App (PWA)** for EV charging station discovery and crowdsourced reliability across Sri Lanka. It is backed by **Supabase (PostgreSQL + PostGIS)** with **no image storage** and **no live battery percentage (SoC)** in Phase 1, designed so a future **Flutter** mobile app plugs directly into the same database views and RPCs.
 
 ## High-Level Architecture
 

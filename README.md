@@ -1,6 +1,6 @@
-# EVMapLK
+# PowerEVLK
 
-**EVMapLK** is a web-first, offline-resilient Progressive Web App (PWA) for discovering EV charging stations and viewing crowdsourced live reliability across Sri Lanka. Built with **Next.js 15 App Router**, **MapLibre GL JS + OpenFreeMap**, and **Supabase (PostgreSQL + PostGIS)**.
+**PowerEVLK** is a web-first, offline-resilient Progressive Web App (PWA) for discovering EV charging stations and viewing crowdsourced live reliability across Sri Lanka. Built with **Next.js 15 App Router**, **MapLibre GL JS + OpenFreeMap**, and **Supabase (PostgreSQL + PostGIS)**.
 
 ## Quick Start (Local Development)
 
@@ -20,7 +20,7 @@
 
 ## Syncing Real Sri Lanka Station Data (OpenStreetMap + Open Charge Map)
 
-EVMapLK ships with a built-in open-data importer (`scripts/sync-stations.mjs`):
+PowerEVLK ships with a built-in open-data importer (`scripts/sync-stations.mjs`):
 
 ```bash
 # Fetches live Sri Lanka stations from OpenStreetMap Overpass (free, no key needed)
@@ -51,7 +51,7 @@ The importer generates:
    - `TURNSTILE_SECRET_KEY`
    - `IP_HASH_SECRET` (`openssl rand -hex 32`)
    - `ADMIN_SECRET` (passphrase for `/admin` moderation queue)
-4. In GitHub repository settings → Variables, set `EVMAP_SITE_URL` so `.github/workflows/keep-alive.yml` pings `/api/health` every 3 days to keep Supabase free tier awake.
+4. In GitHub repository settings → Variables, set `SITE_URL` (`https://noyeq.com/powerevlk`) so `.github/workflows/keep-alive.yml` pings `/api/health` every 3 days to keep Supabase free tier awake.
 
 ## Scripts
 

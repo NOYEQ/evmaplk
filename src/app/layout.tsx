@@ -11,8 +11,8 @@ const originUrl = new URL(canonicalBase).origin;
 export const metadata: Metadata = {
   metadataBase: new URL(originUrl),
   title: {
-    default: "EVMapLK — Sri Lanka EV Charging Map & Live Status",
-    template: "%s | EVMapLK",
+    default: "PowerEVLK — Sri Lanka EV Charging Map & Live Status",
+    template: "%s | PowerEVLK",
   },
   description:
     "Find CCS2, CHAdeMO, GB/T, Type 2, and wall-outlet EV charging stations across Sri Lanka with crowdsourced live status check-ins and offline PWA access.",
@@ -29,17 +29,17 @@ export const metadata: Metadata = {
       { url: withBasePath("/icons/apple-touch-icon.png"), sizes: "180x180", type: "image/png" },
     ],
   },
-  applicationName: "EVMapLK",
+  applicationName: "PowerEVLK",
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
-    title: "EVMapLK",
+    title: "PowerEVLK",
   },
   openGraph: {
     type: "website",
     url: canonicalBase,
-    siteName: "EVMapLK",
-    title: "EVMapLK — Sri Lanka EV Charging Map & Live Status",
+    siteName: "PowerEVLK",
+    title: "PowerEVLK — Sri Lanka EV Charging Map & Live Status",
     description:
       "Cross-network EV charging station directory and crowdsourced reliability platform for Sri Lanka.",
     images: [
@@ -47,13 +47,13 @@ export const metadata: Metadata = {
         url: `${canonicalBase}/og-image.png`,
         width: 1200,
         height: 630,
-        alt: "EVMapLK — Sri Lanka EV Charging Map & Live Status",
+        alt: "PowerEVLK — Sri Lanka EV Charging Map & Live Status",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "EVMapLK — Sri Lanka EV Charging Map & Live Status",
+    title: "PowerEVLK — Sri Lanka EV Charging Map & Live Status",
     description:
       "Find CCS2, CHAdeMO, GB/T, Type 2, and wall-outlet EV chargers across Sri Lanka with live crowdsourced check-ins.",
     images: [`${canonicalBase}/og-image.png`],

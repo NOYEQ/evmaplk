@@ -12,11 +12,11 @@ jobs:
     steps:
       - name: Ping /api/health (no-store DB query)
         env:
-          EVMAP_SITE_URL: ${{ vars.EVMAP_SITE_URL }}
+          SITE_URL: ${{ vars.SITE_URL || vars.EVMAP_SITE_URL }}
         run: |
-          if [ -z "$EVMAP_SITE_URL" ]; then
-            echo "Set repository variable EVMAP_SITE_URL (e.g. https://evmaplk.vercel.app) to enable keep-alive pings."
+          if [ -z "$SITE_URL" ]; then
+            echo "Set repository variable SITE_URL (e.g. https://noyeq.com/powerevlk) to enable keep-alive pings."
             exit 0
           fi
-          curl --fail --silent --show-error "${EVMAP_SITE_URL%/}/api/health"
+          curl --fail --silent --show-error "${SITE_URL%/}/api/health"
           echo ""

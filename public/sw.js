@@ -1,6 +1,6 @@
-const BASE_PATH = "/evmaplk";
-const CACHE_NAME = "evmaplk-static-v3";
-const DATA_CACHE = "evmaplk-data-v3";
+const BASE_PATH = "/powerevlk";
+const CACHE_NAME = "powerevlk-static-v1";
+const DATA_CACHE = "powerevlk-data-v1";
 const APP_SHELL = [
   BASE_PATH,
   `${BASE_PATH}/manifest.json`,

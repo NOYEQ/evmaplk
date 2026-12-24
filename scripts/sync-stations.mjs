@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * EVMapLK Station Importer & Sync Script
+ * PowerEVLK Station Importer & Sync Script
  *
  * Pulls real Sri Lanka EV charging stations from:
  *   1. OpenStreetMap Overpass API (always runs — free, no API key required)
@@ -306,7 +306,7 @@ async function fetchOsmStations() {
         headers: {
           Accept: "application/json",
           "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
-          "User-Agent": "EVMapLK/0.1 (Sri Lanka EV Charging Directory)",
+          "User-Agent": "PowerEVLK/0.1 (Sri Lanka EV Charging Directory)",
         },
         body: new URLSearchParams({ data: OVERPASS_QUERY }),
         signal: AbortSignal.timeout(25_000),
@@ -440,7 +440,7 @@ async function fetchOcmStations() {
   const res = await fetch(url, {
     headers: {
       "X-API-Key": apiKey,
-      "User-Agent": "EVMapLK/0.1",
+      "User-Agent": "PowerEVLK/0.1",
     },
   });
 
@@ -564,7 +564,7 @@ function sqlLiteral(val) {
 function generateSql(stations) {
   const lines = [
     "-- ============================================================================",
-    `-- EVMapLK Imported Sri Lanka EV Charging Stations (${stations.length} stations)`,
+    `-- PowerEVLK Imported Sri Lanka EV Charging Stations (${stations.length} stations)`,
     `-- Generated: ${new Date().toISOString()}`,
     "-- Sources: OpenStreetMap contributors (ODbL) / Open Charge Map (CC BY 4.0)",
     "-- Safe to re-run (uses ON CONFLICT (slug) DO NOTHING)",

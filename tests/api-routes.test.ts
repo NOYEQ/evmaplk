@@ -15,7 +15,7 @@ import {
   POST as postAdminModerate,
 } from "@/app/api/admin/submissions/route";
 
-describe("EVMapLK API Route Handlers (mock mode)", () => {
+describe("PowerEVLK API Route Handlers (mock mode)", () => {
   beforeEach(() => {
     process.env.USE_MOCK_DATA = "true";
     process.env.IP_HASH_SECRET = "test-secret-key";

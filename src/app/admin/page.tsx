@@ -11,7 +11,7 @@ export default function AdminPage() {
     <div className="mx-auto max-w-4xl px-4 py-6 sm:px-6 sm:py-8">
       <div className="mb-6">
         <p className="text-xs font-bold uppercase tracking-wider text-slate-500">
-          EVMapLK Operations
+          PowerEVLK Operations
         </p>
         <h1 className="mt-1 text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white">
           Host Submission Moderation

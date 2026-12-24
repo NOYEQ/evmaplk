@@ -55,7 +55,7 @@ export async function generateMetadata({
 
   return {
     title: `${station.name} — ${station.city} EV Charger`,
-    description: `${station.network} EV charging station in ${station.city}, Sri Lanka. Connectors: ${connectorSummary || "See details"}. Live crowdsourced reliability check-ins on EVMapLK.`,
+    description: `${station.network} EV charging station in ${station.city}, Sri Lanka. Connectors: ${connectorSummary || "See details"}. Live crowdsourced reliability check-ins on PowerEVLK.`,
     alternates: {
       canonical: `${getCanonicalSiteUrl()}/stations/${station.slug}`,
     },

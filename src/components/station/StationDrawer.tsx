@@ -276,7 +276,7 @@ export function StationDrawer({
               {station.metadata.sourceRef
                 ? ` (${station.metadata.sourceRef})`
                 : ""}
-              . Statuses crowdsourced by EVMapLK drivers.
+              . Statuses crowdsourced by PowerEVLK drivers.
             </p>
           )}
         </div>

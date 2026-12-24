@@ -26,7 +26,7 @@ const EvMap = dynamic(
   },
 );
 
-const CACHE_KEY = "evmaplk_stations_cache_v1";
+const CACHE_KEY = "powerevlk_stations_cache_v1";
 
 interface MapExplorerProps {
   initialStations: Station[];
@@ -176,7 +176,7 @@ export function MapExplorer({ initialStations }: MapExplorerProps) {
   return (
     <div className="flex h-[calc(100svh-3.5rem)] flex-col overflow-hidden">
       <h1 className="visually-hidden">
-        EVMapLK — Sri Lanka EV Charging Stations Map &amp; Live Reliability
+        PowerEVLK — Sri Lanka EV Charging Stations Map &amp; Live Reliability
       </h1>
 
       <MapFilters

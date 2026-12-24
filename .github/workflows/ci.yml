@@ -22,4 +22,4 @@ jobs:
       - run: npm run build
         env:
           USE_MOCK_DATA: "true"
-          NEXT_PUBLIC_SITE_URL: "https://noyeq.com/evmaplk"
+          NEXT_PUBLIC_SITE_URL: "https://noyeq.com/powerevlk"
