@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { getCanonicalSiteUrl } from "@/lib/base-path";
 import { CORRIDORS } from "@/lib/data/corridors";
 import {
   getAllVerifiedStations,
@@ -6,9 +7,7 @@ import {
 } from "@/lib/supabase/queries";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = (
-    process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"
-  ).replace(/\/$/, "");
+  const baseUrl = getCanonicalSiteUrl();
 
   let stations: Awaited<ReturnType<typeof getAllVerifiedStations>> = [];
   let cities: Awaited<ReturnType<typeof getCitySummaries>> = [];
@@ -23,7 +22,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const staticRoutes: MetadataRoute.Sitemap = [
     {
-      url: `${baseUrl}/`,
+      url: baseUrl,
       changeFrequency: "hourly",
       priority: 1,
     },

@@ -14,6 +14,7 @@ import { CheckInForm } from "@/components/station/CheckInForm";
 import { CheckInTimeline } from "@/components/station/CheckInTimeline";
 import { ConnectorList } from "@/components/station/ConnectorList";
 import { StatusBadge } from "@/components/station/StatusBadge";
+import { withBasePath } from "@/lib/base-path";
 import {
   formatDistanceKm,
   getGoogleMapsUrl,
@@ -61,7 +62,7 @@ export function StationDrawer({
     let cancelled = false;
     setLoadingCheckIns(true);
 
-    fetch(`/api/stations/${encodeURIComponent(station.slug)}/check-ins`)
+    fetch(withBasePath(`/api/stations/${encodeURIComponent(station.slug)}/check-ins`))
       .then((res) => (res.ok ? res.json() : null))
       .then((data: { checkIns?: CheckIn[] } | null) => {
         if (!cancelled && data?.checkIns) {

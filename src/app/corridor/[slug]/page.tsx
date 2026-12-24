@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Compass, MapPin, Mountain, Navigation, Route } from "lucide-react";
 import { ConnectorList } from "@/components/station/ConnectorList";
 import { StatusBadge } from "@/components/station/StatusBadge";
+import { getCanonicalSiteUrl } from "@/lib/base-path";
 import { CORRIDORS, getCorridorBySlug } from "@/lib/data/corridors";
 import { getGoogleMapsUrl } from "@/lib/geo";
 import { getStationsByCorridorSlug } from "@/lib/supabase/queries";
@@ -26,6 +27,9 @@ export async function generateMetadata({
   return {
     title: corridor.title,
     description: corridor.description,
+    alternates: {
+      canonical: `${getCanonicalSiteUrl()}/corridor/${corridor.slug}`,
+    },
   };
 }
 

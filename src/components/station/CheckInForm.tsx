@@ -9,6 +9,7 @@ import {
   Send,
 } from "lucide-react";
 import { TurnstileWidget } from "@/components/security/TurnstileWidget";
+import { withBasePath } from "@/lib/base-path";
 import { getOrCreateDeviceId } from "@/lib/device-id";
 import type { CheckIn, StationStatus } from "@/types/station";
 
@@ -82,7 +83,7 @@ export function CheckInForm({
 
     try {
       const deviceId = getOrCreateDeviceId();
-      const response = await fetch("/api/check-ins", {
+      const response = await fetch(withBasePath("/api/check-ins"), {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

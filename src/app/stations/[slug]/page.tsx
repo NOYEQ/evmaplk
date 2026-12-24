@@ -13,6 +13,7 @@ import {
 import { ConnectorList } from "@/components/station/ConnectorList";
 import { StationLiveSection } from "@/components/station/StationLiveSection";
 import { StatusBadge } from "@/components/station/StatusBadge";
+import { getCanonicalSiteUrl } from "@/lib/base-path";
 import { getCorridorBySlug } from "@/lib/data/corridors";
 import {
   formatDistanceKm,
@@ -55,6 +56,9 @@ export async function generateMetadata({
   return {
     title: `${station.name} — ${station.city} EV Charger`,
     description: `${station.network} EV charging station in ${station.city}, Sri Lanka. Connectors: ${connectorSummary || "See details"}. Live crowdsourced reliability check-ins on EVMapLK.`,
+    alternates: {
+      canonical: `${getCanonicalSiteUrl()}/stations/${station.slug}`,
+    },
   };
 }
 

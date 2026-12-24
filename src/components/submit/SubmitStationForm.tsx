@@ -5,6 +5,7 @@ import dynamic from "next/dynamic";
 import Link from "next/link";
 import { CheckCircle2, LocateFixed, MapPin, Send } from "lucide-react";
 import { TurnstileWidget } from "@/components/security/TurnstileWidget";
+import { withBasePath } from "@/lib/base-path";
 
 const LocationPickerMap = dynamic(
   () =>
@@ -94,7 +95,7 @@ export function SubmitStationForm() {
 
     setSubmitting(true);
     try {
-      const response = await fetch("/api/submissions", {
+      const response = await fetch(withBasePath("/api/submissions"), {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

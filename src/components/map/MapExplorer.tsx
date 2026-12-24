@@ -5,6 +5,7 @@ import dynamic from "next/dynamic";
 import { MapFilters } from "@/components/map/MapFilters";
 import { StationListView } from "@/components/map/StationListView";
 import { StationDrawer } from "@/components/station/StationDrawer";
+import { withBasePath } from "@/lib/base-path";
 import {
   DEFAULT_FILTERS,
   filterStations,
@@ -55,7 +56,7 @@ export function MapExplorer({ initialStations }: MapExplorerProps) {
       // Ignore storage quota issues
     }
 
-    fetch("/api/stations")
+    fetch(withBasePath("/api/stations"))
       .then((res) => (res.ok ? res.json() : null))
       .then((data: { stations?: Station[] } | null) => {
         if (data?.stations && data.stations.length > 0) {

@@ -1,15 +1,14 @@
 import type { MetadataRoute } from "next";
+import { BASE_PATH, getCanonicalSiteUrl } from "@/lib/base-path";
 
 export default function robots(): MetadataRoute.Robots {
-  const baseUrl = (
-    process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"
-  ).replace(/\/$/, "");
+  const baseUrl = getCanonicalSiteUrl();
 
   return {
     rules: {
       userAgent: "*",
-      allow: "/",
-      disallow: ["/admin", "/api/"],
+      allow: `${BASE_PATH}/`,
+      disallow: [`${BASE_PATH}/admin`, `${BASE_PATH}/api/`],
     },
     sitemap: `${baseUrl}/sitemap.xml`,
   };

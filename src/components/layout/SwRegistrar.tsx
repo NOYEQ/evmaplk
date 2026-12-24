@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import { BASE_PATH, withBasePath } from "@/lib/base-path";
 
 export function SwRegistrar() {
   useEffect(() => {
@@ -8,9 +9,11 @@ export function SwRegistrar() {
       return;
     }
 
-    navigator.serviceWorker.register("/sw.js").catch(() => {
-      // Ignore registration errors in restricted or private browsing modes
-    });
+    navigator.serviceWorker
+      .register(withBasePath("/sw.js"), { scope: `${BASE_PATH}/` })
+      .catch(() => {
+        // Ignore registration errors in restricted or private browsing modes
+      });
   }, []);
 
   return null;

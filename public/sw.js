@@ -1,6 +1,11 @@
-const CACHE_NAME = "evmaplk-static-v1";
-const DATA_CACHE = "evmaplk-data-v1";
-const APP_SHELL = ["/", "/manifest.json", "/icons/icon.svg"];
+const BASE_PATH = "/evmaplk";
+const CACHE_NAME = "evmaplk-static-v2";
+const DATA_CACHE = "evmaplk-data-v2";
+const APP_SHELL = [
+  BASE_PATH,
+  `${BASE_PATH}/manifest.json`,
+  `${BASE_PATH}/icons/icon.svg`,
+];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
@@ -30,9 +35,10 @@ self.addEventListener("fetch", (event) => {
 
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
+  if (!url.pathname.startsWith(BASE_PATH)) return;
 
-  // Stale-while-revalidate for /api/stations so offline list/map always has pins
-  if (url.pathname === "/api/stations") {
+  // Stale-while-revalidate for /evmaplk/api/stations so offline list/map always has pins
+  if (url.pathname === `${BASE_PATH}/api/stations`) {
     event.respondWith(
       caches.open(DATA_CACHE).then(async (cache) => {
         const cached = await cache.match(request);
@@ -52,7 +58,7 @@ self.addEventListener("fetch", (event) => {
   }
 
   // Skip other API endpoints (health, admin, check-ins)
-  if (url.pathname.startsWith("/api/")) return;
+  if (url.pathname.startsWith(`${BASE_PATH}/api/`)) return;
 
   // Network-first for HTML navigations with cache fallback
   if (request.mode === "navigate") {
@@ -67,16 +73,16 @@ self.addEventListener("fetch", (event) => {
         })
         .catch(async () => {
           const cachedPage = await caches.match(request);
-          return cachedPage || caches.match("/");
+          return cachedPage || caches.match(BASE_PATH);
         }),
     );
     return;
   }
 
-  // Cache-first for static Next.js build assets & icons
+  // Cache-first for static Next.js build assets & icons under /evmaplk
   if (
-    url.pathname.startsWith("/_next/static/") ||
-    url.pathname.startsWith("/icons/")
+    url.pathname.startsWith(`${BASE_PATH}/_next/static/`) ||
+    url.pathname.startsWith(`${BASE_PATH}/icons/`)
   ) {
     event.respondWith(
       caches.match(request).then(

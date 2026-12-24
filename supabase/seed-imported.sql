@@ -1,6 +1,6 @@
 -- ============================================================================
 -- EVMapLK Imported Sri Lanka EV Charging Stations (67 stations)
--- Generated: 2026-12-23T20:34:13.868Z
+-- Generated: 2026-12-24T12:59:36.145Z
 -- Sources: OpenStreetMap contributors (ODbL) / Open Charge Map (CC BY 4.0)
 -- Safe to re-run (uses ON CONFLICT (slug) DO NOTHING)
 -- ============================================================================

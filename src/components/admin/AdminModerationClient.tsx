@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Check, Lock, RefreshCw, X } from "lucide-react";
+import { withBasePath } from "@/lib/base-path";
 import { CORRIDORS } from "@/lib/data/corridors";
 import { slugify } from "@/lib/geo";
 import { formatRelativeTime } from "@/lib/status";
@@ -24,7 +25,7 @@ export function AdminModerationClient() {
     setLoading(true);
     setError(null);
     try {
-      const res = await fetch("/api/admin/submissions", {
+      const res = await fetch(withBasePath("/api/admin/submissions"), {
         headers: { "x-admin-secret": adminSecret },
         cache: "no-store",
       });
@@ -60,7 +61,7 @@ export function AdminModerationClient() {
     setBusyId(submissionId);
     setError(null);
     try {
-      const res = await fetch("/api/admin/submissions", {
+      const res = await fetch(withBasePath("/api/admin/submissions"), {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

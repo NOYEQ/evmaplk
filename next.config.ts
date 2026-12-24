@@ -1,8 +1,21 @@
 import type { NextConfig } from "next";
 
+const BASE_PATH = "/evmaplk";
+
 const nextConfig: NextConfig = {
+  basePath: BASE_PATH,
   reactStrictMode: true,
   poweredByHeader: false,
+  async redirects() {
+    return [
+      {
+        source: "/",
+        destination: BASE_PATH,
+        basePath: false,
+        permanent: false,
+      },
+    ];
+  },
   async headers() {
     return [
       {
@@ -14,7 +27,7 @@ const nextConfig: NextConfig = {
           },
           {
             key: "Service-Worker-Allowed",
-            value: "/",
+            value: `${BASE_PATH}/`,
           },
         ],
       },

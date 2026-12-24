@@ -2,19 +2,28 @@ import type { Metadata, Viewport } from "next";
 import { Header } from "@/components/layout/Header";
 import { OfflineBanner } from "@/components/layout/OfflineBanner";
 import { SwRegistrar } from "@/components/layout/SwRegistrar";
+import { getCanonicalSiteUrl, withBasePath } from "@/lib/base-path";
 import "./globals.css";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+const canonicalBase = getCanonicalSiteUrl();
+const originUrl = new URL(canonicalBase).origin;
 
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
+  metadataBase: new URL(originUrl),
   title: {
     default: "EVMapLK — Sri Lanka EV Charging Map & Live Status",
     template: "%s | EVMapLK",
   },
   description:
     "Find CCS2, CHAdeMO, GB/T, Type 2, and wall-outlet EV charging stations across Sri Lanka with crowdsourced live status check-ins and offline PWA access.",
-  manifest: "/manifest.json",
+  alternates: {
+    canonical: canonicalBase,
+  },
+  manifest: withBasePath("/manifest.json"),
+  icons: {
+    icon: withBasePath("/icons/icon.svg"),
+    apple: withBasePath("/icons/icon-192.png"),
+  },
   applicationName: "EVMapLK",
   appleWebApp: {
     capable: true,
@@ -23,6 +32,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
+    url: canonicalBase,
     siteName: "EVMapLK",
     title: "EVMapLK — Sri Lanka EV Charging Map & Live Status",
     description:

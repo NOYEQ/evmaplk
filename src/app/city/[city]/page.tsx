@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Clock, MapPin, Navigation, Zap } from "lucide-react";
 import { ConnectorList } from "@/components/station/ConnectorList";
 import { StatusBadge } from "@/components/station/StatusBadge";
+import { getCanonicalSiteUrl } from "@/lib/base-path";
 import { getGoogleMapsUrl } from "@/lib/geo";
 import {
   getCitySummaries,
@@ -34,6 +35,9 @@ export async function generateMetadata({
   return {
     title: `EV Charging Stations in ${cityName}, Sri Lanka`,
     description: `Browse ${stations.length} verified EV charging stations in ${cityName}, Sri Lanka with CCS2, CHAdeMO, GB/T, and Type 2 availability plus live driver check-ins.`,
+    alternates: {
+      canonical: `${getCanonicalSiteUrl()}/city/${stations[0].city_slug}`,
+    },
   };
 }
 

@@ -1,10 +1,14 @@
 import type { Metadata } from "next";
 import { SubmitStationForm } from "@/components/submit/SubmitStationForm";
+import { getCanonicalSiteUrl } from "@/lib/base-path";
 
 export const metadata: Metadata = {
   title: "Add an EV Charging Station",
   description:
     "Submit a missing public EV charger, hotel destination charger, or villa wall outlet in Sri Lanka to EVMapLK.",
+  alternates: {
+    canonical: `${getCanonicalSiteUrl()}/submit`,
+  },
 };
 
 export default function SubmitPage() {
