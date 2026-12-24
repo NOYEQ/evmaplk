@@ -3,8 +3,8 @@
 -- Run directly in Supabase SQL Editor or via `supabase db push`
 -- ============================================================================
 
--- 1. Enable PostGIS for spatial queries (uses native gen_random_uuid())
-CREATE EXTENSION IF NOT EXISTS postgis;
+-- 1. Enable PostGIS in Supabase's `extensions` schema (avoids public.rls_auto_enable() conflict on spatial_ref_sys)
+CREATE EXTENSION IF NOT EXISTS postgis WITH SCHEMA extensions;
 
 -- 2. Enum Types
 DO $$ BEGIN
@@ -42,7 +42,7 @@ CREATE TABLE IF NOT EXISTS public.stations (
   address TEXT NOT NULL,
   lat DOUBLE PRECISION NOT NULL CHECK (lat BETWEEN 5.5 AND 10.2),
   lng DOUBLE PRECISION NOT NULL CHECK (lng BETWEEN 79.2 AND 82.2),
-  location GEOGRAPHY(Point, 4326) NOT NULL,
+  location extensions.geography(Point, 4326) NOT NULL,
   google_maps_url TEXT,
   is_24_hours BOOLEAN NOT NULL DEFAULT false,
   is_verified BOOLEAN NOT NULL DEFAULT false,
@@ -61,9 +61,10 @@ CREATE TABLE IF NOT EXISTS public.stations (
 CREATE OR REPLACE FUNCTION public.sync_station_fields()
 RETURNS TRIGGER
 LANGUAGE plpgsql
+SET search_path = public, extensions
 AS $$
 BEGIN
-  NEW.location := ST_SetSRID(ST_MakePoint(NEW.lng, NEW.lat), 4326)::geography;
+  NEW.location := extensions.ST_SetSRID(extensions.ST_MakePoint(NEW.lng, NEW.lat), 4326)::extensions.geography;
   IF NEW.city_slug IS NULL OR length(trim(NEW.city_slug)) = 0 THEN
     NEW.city_slug := trim(both '-' from lower(regexp_replace(trim(NEW.city), '[^a-zA-Z0-9]+', '-', 'g')));
   END IF;
@@ -217,6 +218,7 @@ RETURNS TABLE (
 )
 LANGUAGE sql
 STABLE
+SET search_path = public, extensions
 AS $$
   SELECT
     s.id,
@@ -227,14 +229,17 @@ AS $$
     s.city_slug,
     s.current_status,
     s.last_verified_at,
-    ST_Distance(s.location, ST_SetSRID(ST_MakePoint(user_lng, user_lat), 4326)::geography) AS distance_meters,
+    extensions.ST_Distance(
+      s.location,
+      extensions.ST_SetSRID(extensions.ST_MakePoint(user_lng, user_lat), 4326)::extensions.geography
+    ) AS distance_meters,
     s.lat,
     s.lng
   FROM public.stations s
   WHERE s.is_verified = true
-    AND ST_DWithin(
+    AND extensions.ST_DWithin(
       s.location,
-      ST_SetSRID(ST_MakePoint(user_lng, user_lat), 4326)::geography,
+      extensions.ST_SetSRID(extensions.ST_MakePoint(user_lng, user_lat), 4326)::extensions.geography,
       radius_meters
     )
   ORDER BY distance_meters ASC;
@@ -254,7 +259,7 @@ CREATE OR REPLACE FUNCTION public.submit_check_in(
 RETURNS JSONB
 LANGUAGE plpgsql
 SECURITY DEFINER
-SET search_path = public
+SET search_path = public, extensions
 AS $$
 DECLARE
   v_station_slug TEXT;
@@ -328,7 +333,7 @@ CREATE OR REPLACE FUNCTION public.approve_station_submission(
 RETURNS UUID
 LANGUAGE plpgsql
 SECURITY DEFINER
-SET search_path = public
+SET search_path = public, extensions
 AS $$
 DECLARE
   v_sub public.station_submissions%ROWTYPE;

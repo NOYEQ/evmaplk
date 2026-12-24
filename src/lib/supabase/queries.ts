@@ -421,13 +421,18 @@ export async function checkDatabaseHealth(): Promise<{
 
   try {
     const supabase = getSupabasePublicServerClient();
-    const { count, error } = await supabase
+    const { count, error, status } = await supabase
       .from("stations")
-      .select("id", { count: "exact", head: true })
-      .eq("is_verified", true);
+      .select("id", { count: "exact" })
+      .eq("is_verified", true)
+      .limit(1);
 
-    if (error) {
-      return { ok: false, mode: "supabase", error: error.message };
+    if (error || status >= 400) {
+      return {
+        ok: false,
+        mode: "supabase",
+        error: error?.message || `Supabase returned HTTP ${status}`,
+      };
     }
 
     return { ok: true, mode: "supabase", stationCount: count ?? 0 };
