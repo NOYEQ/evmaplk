@@ -270,15 +270,20 @@ export function StationDrawer({
             <CheckInTimeline checkIns={checkIns} loading={loadingCheckIns} />
           </section>
 
-          {station.metadata.source && (
-            <p className="border-t border-slate-100 pt-3 text-[11px] text-slate-400 dark:border-slate-800 dark:text-slate-500">
-              Location data via {station.metadata.source}
-              {station.metadata.sourceRef
-                ? ` (${station.metadata.sourceRef})`
-                : ""}
-              . Statuses crowdsourced by PowerEVLK drivers.
+          <div className="border-t border-slate-100 pt-3 text-[11px] text-slate-400 dark:border-slate-800 dark:text-slate-500">
+            {station.metadata.source && (
+              <p>
+                Location data via {station.metadata.source}
+                {station.metadata.sourceRef
+                  ? ` (${station.metadata.sourceRef})`
+                  : ""}
+                . Statuses crowdsourced by PowerEVLK drivers.
+              </p>
+            )}
+            <p className={station.metadata.source ? "mt-1" : ""}>
+              PowerEVLK &middot; Powered by Noyeq
             </p>
-          )}
+          </div>
         </div>
       </aside>
     </div>

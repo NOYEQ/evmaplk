@@ -33,8 +33,13 @@ export function Header() {
               className="h-8 w-8 object-contain"
             />
           </span>
-          <span className="text-base sm:text-lg">
-            PowerEV<span className="text-emerald-600 dark:text-emerald-400">LK</span>
+          <span className="flex flex-col leading-none">
+            <span className="text-base font-bold tracking-tight sm:text-lg">
+              PowerEV<span className="text-emerald-600 dark:text-emerald-400">LK</span>
+            </span>
+            <span className="mt-0.5 text-[10px] font-medium tracking-wide text-slate-400 dark:text-slate-500">
+              Powered by Noyeq
+            </span>
           </span>
         </Link>
 

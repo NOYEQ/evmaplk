@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { OfflineBanner } from "@/components/layout/OfflineBanner";
 import { SwRegistrar } from "@/components/layout/SwRegistrar";
@@ -87,6 +88,7 @@ export default function RootLayout({
         <Header />
         <OfflineBanner />
         <main id="main-content">{children}</main>
+        <Footer />
       </body>
     </html>
   );
